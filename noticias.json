@@ -1,6 +1,76 @@
 {
-  "atualizado": "2026-12-05T04:33:12.301756+00:00",
+  "atualizado": "2026-12-05T13:55:07.035274+00:00",
   "noticias": [
+    {
+      "id": "eb4bbd2d3fd3b10981bd225964f8308b",
+      "titulo": "Janones anuncia que Lula fará transmissão ao vivo neste domingo (7)",
+      "descricao": "Janones anuncia que Lula fará transmissão ao vivo neste domingo (7)",
+      "link": "https://www.oliberal.com/politica/janones-anuncia-que-lula-fara-transmissao-ao-vivo-neste-domingo-7-1.1201607",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-05T13:55:04.254630+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "56f59704911d2f3ed17065719c8e8527",
+      "titulo": "Arábia Saudita promete resposta após míssil lançado pelos houthis atingir píer",
+      "descricao": "Arábia Saudita promete resposta após míssil lançado pelos houthis atingir píer",
+      "link": "https://www.oliberal.com/mundo/arabia-saudita-promete-resposta-apos-missil-lancado-pelos-houthis-atingir-pier-1.1201608",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-05T13:55:03.922667+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "a8564407b16f4b669408b5576203ac71",
+      "titulo": "Quem é Maurizio Mariani, árbitro de Palmeiras e Toluca pela Copa Intercontinental da Fifa",
+      "descricao": "Quem é Maurizio Mariani, árbitro de Palmeiras e Toluca pela Copa Intercontinental da Fifa",
+      "link": "https://www.oliberal.com/esportes/quem-e-maurizio-mariani-arbitro-de-palmeiras-e-toluca-pela-copa-intercontinental-da-fifa-1.1201609",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-05T13:55:03.594921+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "d779da6b148c3ddcff3cc27567378a32",
+      "titulo": "Empresário é preso em Belém suspeito de fraudar venda de placas solares",
+      "descricao": "Empresário é preso em Belém suspeito de fraudar venda de placas solares Um empresário foi preso, nesta sexta-feira (4), suspeito de fraudar a venda de placas solares na Região Metropolitana. De acordo com as investigações, o prejuízo causado às vítimas chega a mais de R$ 100 mil. O mandado de prisão, determinado pela Justiça, foi cumprido em uma residência no bairro do Marco, em Belém. O suspeito, identificado como Mauro José Pereira Júnior, é apontado pelas autoridades como o chefe do esquema de venda fraudulenta de sistemas de captação de energia solar. Conforme apontado pela Delegacia do Consumidor, o investigado criou uma empresa para comercializar as placas solares. No entanto, os equipamentos vendidos nunca eram entregues aos clientes. ✅ Receba as notícias do g1 Pará direto no WhatsApp Após três meses de investigações, os policiais identificaram que o empresário nrealizava a solicitação dos equipamentos para o fabricante. Além da prisão de Mauro José, foram cumpridos mandados de busca e apreensão no endereço de uma outra mulher investigada, que teria ligação com as fraudes. No local, os agentes apreenderam documentos e uma placa solar. A polícia informou que as investigações continuam para identificar outros participantes no esquema de fraude. Até o momento, o suspeito não tem defesa apresentada. Vídeos com as principais notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/05/empresario-e-preso-em-belem-suspeito-de-fraudar-venda-de-placas-solares.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/PS2CHE7qWNOxgXAW2EEID2imAnQ=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s01.video.glbimg.com/deo/vi/60/97/15309760",
+      "data": "2026-12-05T13:23:58+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "d97b031feeebc6d6525e88ccb7cf8fe5",
+      "titulo": "Belém, Ananindeua e Santa Izabel terão falta de energia por até 6 horas; veja datas e locais afetados",
+      "descricao": "A Equatorial Pará realizará serviços de manutenção preventiva e modernização da rede elétrica nos dias 7 e 9 de dezembro, provocando interrupções temporárias no fornecimento de energia em áreas de três municípios paraenses. A Equatorial Pará fará desligamentos programados de até seis horas em áreas de Belém, Ananindeua e Santa Izabel do Pará nos dias 7 e 9 de dezembro. O post Belém, Ananindeua e Santa Izabel terão falta de energia por até 6 horas; veja datas e locais afetados apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/belem-ananindeua-e-santa-izabel-terao-falta-de-energia-por-ate-6-horas-veja-datas-e-locais-afetados/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Trabalho-em-altura-na-rua.png",
+      "data": "2026-12-05T13:19:03+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "fe9b27660b7f1c26ad6e557d83371082",
+      "titulo": "Feriado de Nossa Senhora da Conceição altera atendimento nas unidades estaduais de saúde; veja o que abre",
+      "descricao": "Hospitais estaduais manterão os atendimentos essenciais durante o feriado prolongado de Nossa Senhora da Conceição, enquanto unidades especializadas, policlínicas e centros de saúde terão alterações no expediente. Sespa divulgou a programação especial da rede estadual de saúde para o feriado de 8 de dezembro, com urgência e emergência mantidas e mudanças em consultas e exames. O post Feriado de Nossa Senhora da Conceição altera atendimento nas unidades estaduais de saúde; veja o que abre apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/feriado-de-nossa-senhora-da-conceicao-altera-atendimento-nas-unidades-estaduais-de-saude-veja-o-que-abre/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/sespaatende2.png",
+      "data": "2026-12-05T13:00:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "49fbf6dcb466d8dd340d3c324927eb13",
+      "titulo": "Belém, Ananindeua e Santa Izabel ficarão sem energia; veja datas e bairros afetados",
+      "descricao": "Equatorial realiza serviços de manutenção e melhorias na rede elétrica em três municípios. Divulgação. Moradores de Belém, Ananindeua e Santa Izabel do Pará terão o fornecimento de energia elétrica interrompido na segunda-feira (7) e quarta-feira (9) de dezembro. A Equatorial Pará confirmou um cronograma de desligamentos programados para realizar serviços de manutenção preventiva e modernização da rede de distribuição. Segundo a concessionária, os desligamentos são necessários para garantir a segurança dos técnicos que trabalham na substituição de fiação, troca de postes e manutenção preventiva de equipamentos. ✅ Receba as notícias do g1 Pará direto no WhatsApp O que fazer durante o desligamento? Para evitar prejuízos e acidentes, a distribuidora recomenda que os consumidores adotem algumas medidas: Eletrodomésticos: Retire aparelhos eletroeletrônicos sensíveis da tomada durante o período de suspensão. Segurança na rede: Evite mexer na rede elétrica interna ou externa do imóvel durante o desligamento. Veja o cronograma completo de locais afetados: ANANINDEUA Data: Segunda-feira, 7 de dezembro Horário: Das 9h30 às 15h30 Bairro: Distrito Industrial Ruas afetadas: Quarta Travessa (entre a Quadra 9 e a Avenida Principal); Quadra 10 (entre a Quarta Travessa e a Rodovia PA-150); Quadra 11 (entre a Avenida Principal e a Quadra 9); Quadra 8 (entre a Avenida Zacarias de Assunção e a Quadra 2); Quadra 3 (entre a Quadra 2 e a Avenida Principal); Quadra 2 (entre a Quadra 3 e a Travessa B); Avenida Principal (entre a Rodovia PA-150 e a Terceira Travessa); Rodovia PA-150 (entre a Quadra 15 e a Avenida Zacarias de Assunção). BELÉM Data: Segunda-feira, 7 de dezembro Horário: Das 9h30 às 15h30 Bairro: Marambaia Ruas afetadas: Avenidas Santarém e Maracanã (entre a Rua da Marinha e a Travessa Marapanim); Rua da Marinha (entre as avenidas Santarém e Maracanã); Rua Bujaru (entre a Travessa Faro e a Rua da Marinha); Rua Salvaterra (entre as travessas Marapanim e Itupiranga); Travessa Faro (entre a Rua Salvaterra e a Avenida Santarém); Travessa Itupiranga (entre a Avenida Maracanã e a Rua Bujaru). SANTA IZABEL DO PARÁ Data: Quarta-feira, 9 de dezembro Horário: Das 9h30 às 15h30 Bairro: Santa Lúcia II Local afetado: Todo o conjunto residencial Raimundo César Gaspar. Agora no g1 Vídeos com as principais notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/05/belem-ananindeua-e-santa-izabel-ficarao-sem-energia-veja-datas-e-bairros-afetados.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/u7kzdlCUXt2c3272Ng0E0ZjYW8k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/B/cTOiJ9SaaAASwdiKBgfQ/desligamento-programado-equatorial-realiza-servicos-de-manutencao-e-melhorias-na-rede-eletrica-em-tres-municipios-2-.jpeg",
+      "data": "2026-12-05T09:00:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "fc09fd384211de2d93218d073dd4e679",
       "titulo": "Anvisa suspende comercialização de body splash ligado ao influenciador Enaldinho",
@@ -9,76 +79,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201569%3A1796433876%2FEDI%C3%87%C3%83O%2520-%2520O%2520LIBERAL%2520-%2520GRADES%2520(14).png%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-05T04:33:11.136387+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "6a7a7b7283e79e364ddf74f553a9a997",
-      "titulo": "TRT-8 tem nova direção para biênio 2026-2028",
-      "descricao": "TRT-8 tem nova direção para biênio 2026-2028",
-      "link": "https://www.oliberal.com/politica/trt-8-tem-nova-direcao-para-bienio-2026-2028-1.1201573",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201574%3A1796436320%2FFoto%2520Divulga%C3%A7%C3%A3o%2520TRT-8.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-05T04:33:10.857138+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e8ef15793a6cc5b4e5e5904f31410304",
-      "titulo": "Prefeitura de Belém realiza leilão de veículos; saiba como participar",
-      "descricao": "Prefeitura de Belém realiza leilão de veículos; saiba como participar",
-      "link": "https://www.oliberal.com/para/prefeitura-de-belem-realiza-leilao-de-veiculos-saiba-como-participar-1.1201577",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201578%3A1796437027%2FPATIO-DE-RETENCAO-DA-SEGBEL-14-2048x1261.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-05T04:33:10.579799+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "b9d32b8424acc7df93291db6564b9681",
-      "titulo": "Previsão do tempo hoje para Belém (PA): sol com algumas nuvens; chove rápido durante o dia e à noite",
-      "descricao": "Previsão do tempo hoje em Belém g1 A previsão do tempo para este sábado (5) para Belém (PA) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 33ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, pancadas de chuva e trovoadas. Previsão do tempo para amanhã em Belém, domingo (6) Para este domingo (6), a previsão é de sol com algumas nuvens. Chove rápido durante o dia e à noite. Veja a previsão do tempo para os próximos dias em Belém (PA). Previsão do tempo nos próximos 8 dias em Belém g1 📱Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
-      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/05/previsao-do-tempo-hoje-para-belem-pa-sol-com-algumas-nuvens-chove-rapido-durante-o-dia-e-a-noite.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/53vmHErQmtzY0TZ4ivYUkCrC8C4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/k/bocZo5SjmJo6jdTgaPWw/previsao-tempo-bel-m-20261205-010217.jpeg",
-      "data": "2026-12-05T04:02:27+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "d8876b45fe8ed59a34f67b7496e07930",
-      "titulo": "Mancha verde no Xingu: MPF pede na Justiça água limpa e comida para indígenas e ribeirinhos",
-      "descricao": "Mancha verde de 30 km em rio ameaça terras indígenas no PA O Ministério Público Federal (MPF) entrou com uma ação na Justiça Federal, na quarta-feira (2), para garantir água limpa, comida e informação às famílias indígenas e ribeirinhas atingidas pela mancha verde no Rio Bacajá, no Igarapé Pariaxá e em trechos do Rio Xingu. A região fica na Volta Grande do Xingu, em Anapu e Senador José Porfírio, no Pará. A mancha é causada por uma proliferação massiva de cianobactérias, que deixa a água imprópria para beber, cozinhar, tomar banho e pescar. O que são cianobactérias? são micro-organismos que vivem na água. Quando se multiplicam em excesso, podem produzir toxinas que causam danos ao fígado e ao sistema nervoso. A ação é contra a União, a Fundação Nacional dos Povos Indígenas (Funai), o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama), o estado do Pará, o município de Anapu e a Norte Energia, concessionária da Usina Hidrelétrica de Belo Monte. O MPF pede que todos atuem de forma articulada, como uma força-tarefa, para que as comunidades não continuem sem atendimento. O g1 solicitou um posicionamento aos envolvidos e aguarda retorno. O que o MPF pede? O MPF pede uma decisão urgente para que, em até 48 horas, a Norte Energia e o município de Anapu comecem a levar água limpa todos os dias, por caminhões-pipa, até as casas das famílias ribeirinhas. A mesma obrigação deve valer para a União, por meio da Secretaria de Saúde Indígena (Sesai), e para a Funai, no atendimento às famílias indígenas. Em nota, a Norte Energia afirmou que as \"análises técnicas realizadas com amostras do local demonstraram que a mancha verde verificada no rio Bacajá não tem correlação com a Usina Hidrelétrica Belo Monte\". \"No prazo assinalado pela justiça, responderá aos termos da ação referida, que foi impetrada pelo MPF contra a companhia e diversas outras partes. A Norte Energia mantém diálogo institucional com o MPF e segue prestando os esclarecimentos necessários\", disse em nota. ✅ Clique e siga o canal do g1 PA no WhatsApp Essa água é para uso doméstico, banho e higiene. Em outro processo, a Justiça já obrigou a Norte Energia a fornecer água potável para consumo a todas as famílias do Trecho de Vazão Reduzida (TVR) do Rio Xingu, parte do rio que perdeu até 80% da vazão com o desvio das águas para a usina. Veja os demais pedidos: Cestas básicas: Norte Energia e Anapu (ribeirinhos) e União e Funai (indígenas) devem apresentar, em cinco dias, um cronograma de entrega mensal, com fontes de proteína para substituir a pesca e a criação de peixes. Alertas: estado do Pará, Anapu e Norte Energia devem divulgar, imediatamente, avisos no rádio, na internet e em locais públicos sobre as restrições ao uso da água e ao consumo de peixes e outros animais do Rio Bacajá. Análises: o estado, com o Laboratório Central de Saúde Pública (Lacen), e o Distrito Sanitário Especial Indígena (Dsei) de Altamira devem coletar e analisar a água dos rios Bacajá e Xingu toda semana. Fiscalização: o Ibama deve fazer fiscalização emergencial no TVR para apurar as causas da proliferação. Mancha verde atinge rios próximos de comunidades ribeirinhas e indígenas na Volta Grande do Xingu, no Pará. Josiel Juruna/MATI-VGX O MPF também pede relatórios à Justiça a cada 15 dias, para comprovar o cumprimento das medidas, até que não haja mais risco à saúde de indígenas e ribeirinhos. Segundo o pedido, quem não cumprir deve pagar multa de R$ 50 mil por dia. Medidas não saíram do papel, diz MPF Em novembro, o MPF reuniu os órgãos envolvidos, e foram combinados compromissos em quatro áreas: monitoramento das famílias e da água, informação à população, abastecimento emergencial de água e entrega de cestas básicas. Segundo a ação, as medidas não foram executadas de forma efetiva. A Secretaria de Estado de Saúde Pública (Sespa), a Secretaria de Estado de Meio Ambiente e Sustentabilidade (Semas) e o Dsei de Altamira não informaram ao MPF o que fizeram. A Funai informou que a entrega de alimentos para comunidades da Volta Grande do Xingu, incluindo a Terra Indígena Arara da Volta Grande do Xingu, diretamente atingida pela mancha, pode ocorrer só a partir de janeiro de 2027. Na ação, o MPF aponta a resposta como inaceitável. O que dizem os envolvidos na ação? A prefeitura de Anapu fez novas coletas, com resultado previsto para 20 a 25 dias, pediu 70 cestas básicas à Norte Energia e decretou situação de emergência em 24 de novembro. O MPF reconhece as medidas, mas considera longo o prazo das análises e aponta que a falta de água e de comida das famílias ainda não foi resolvida. A Norte Energia informou redução nas concentrações de cianobactérias, de até 72% em um dos pontos monitorados. O MPF ressalta que a empresa não afirma que o problema foi superado. VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/04/mancha-verde-no-xingu-mpf-pede-na-justica-agua-limpa-e-comida-para-indigenas-e-ribeirinhos.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/M_LSRC1RTSTiouzfj0e0iRjsLZQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/V/w/EUVrA8SV2a2EgFwhVrbw/encontro-pariaxa-bacaja-27-outubro-2026-credito-josiel-juruna-mati-vgx.jpg",
-      "data": "2026-12-05T01:40:49+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "5c46d4e07c540fc1c232c277b7a2b4bc",
-      "titulo": "Incêndio no Supermercado Assaí deixa um morto e vários feridos",
-      "descricao": "Incêndio em unidade da rede de supermercados Assaí Atacadista em Belo Horizonte. Foto: Reprodução Incêndio aconteceu no início da tarde dessa quinta-feira (3/11) e atingiu, além do supermercado, uma academia da rede SmartFit. O post Incêndio no Supermercado Assaí deixa um morto e vários feridos apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/brasil/assai-lamenta-morte-em-incendio-em-bh-e-presta-apoio-as-vitimas/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_cidades-incendio-assai_atacadista-belo_horizonte-1796338607.jpg",
-      "data": "2026-12-05T01:34:22+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "2fb3c2424157766b7847fa1d0184c5be",
-      "titulo": "Resultado da Super Sete: veja os números sorteados do concurso 930 desta sexta-feira (4)",
-      "descricao": "Super Sete, as colunas da sorte. Foto: Reprodução Confira o resultado, saiba como apostar, números mais sorteados, e as chances de ganhar na Super Sete com prêmio acumulado em R$ 1 milhão. O post Resultado da Super Sete: veja os números sorteados do concurso 930 desta sexta-feira (4) apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/resultado-da-super-sete-veja-os-numeros-sorteados-do-concurso-930-desta-sexta-feira-4/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/07/convertida_1200x628_loteria-supersete_jpg_optimal.jpg",
-      "data": "2026-12-05T00:26:22+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "00564f98a43c61c2b3f0ab1af83e9291",
-      "titulo": "Petroleiro causa acidente e explode durante transferência de petróleo no Estreito de Ormuz",
-      "descricao": "Petroleiro causa acidente e explode durante transferência de petróleo no Estreito de Ormuz",
-      "link": "https://www.oliberal.com/mundo/petroleiro-causa-acidente-e-explode-durante-transferencia-de-petroleo-no-estreito-de-ormuz-1.1201517",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201518%3A1796425796%2FCaptura%2520de%2520Tela%25202026-12-04%2520a%CC%80s%252020.08.59.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-04T23:23:30.479295+00:00",
       "categoria": "PARÁ"
     }
   ]
