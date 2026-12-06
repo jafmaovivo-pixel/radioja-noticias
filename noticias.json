@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-06T11:06:44.489372+00:00",
+  "atualizado": "2026-12-06T19:25:31.567718+00:00",
   "noticias": [
+    {
+      "id": "041a3cee38b82ce54dd40bbf09a12007",
+      "titulo": "Homem morre após troca de tiros com PM em Bragança",
+      "descricao": "Homem morre após troca de tiros com PM em Bragança",
+      "link": "https://www.oliberal.com/policia/homem-morre-apos-troca-de-tiros-com-pm-em-braganca-1.1201807",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.213628%3A1796582807%2FWhatsApp%2520Image%25202019-11-18%2520at%252018.16.19.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-06T19:25:28.245458+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "7077523d34fa5746d2c6cf29cece22a8",
+      "titulo": "Maranhense é encontrada morta dentro de residência no Pará",
+      "descricao": "Maranhense é encontrada morta dentro de residência no Pará",
+      "link": "https://www.oliberal.com/policia/maranhense-e-encontrada-morta-dentro-de-residencia-no-para-1.1201808",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1166253%3A1796583493%2Fdownload.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-06T19:25:28.029546+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "0e06bada963d1abc13ae992d318a5e50",
+      "titulo": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
+      "descricao": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
+      "link": "https://www.oliberal.com/politica/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario-1.1201810",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-06T19:25:27.644642+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "048d664173022ec10cb61d72f8369537",
+      "titulo": "Mister Brasil 2026, Ian Aguiar fala sobre bissexualidade após rumores de romance",
+      "descricao": "Eleito Mister Brasil Universo 2026, Ian Aguiar falou sobre sua orientação sexual. Fotos: Reprodução/Instagram Apontado como affair de Lucas Guimarães, modelo paraense afirmou que nunca escondeu sua orientação sexual e defendeu o direito à privacidade. O post Mister Brasil 2026, Ian Aguiar fala sobre bissexualidade após rumores de romance apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/entretenimento/mister-brasil-2026-ian-aguiar-fala-sobre-bissexualidade-apos-rumores-de-romance/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Ian-Aguiar-1.jpg",
+      "data": "2026-12-06T18:42:31+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "e4221b87165c228ef4fa93ca0c165026",
+      "titulo": "Quem lucra com a destruição da Amazônia? Investigação aponta empresário no Pará",
+      "descricao": "Além do El Niño: investigação aponta responsabilidades econômicas pelas queimadas na Amazônia Investigação do site O Joio e O Trigo identificou empresário do agronegócio multado pelo Ibama em quase R$ 50 milhões por queimadas no Pará. O post Quem lucra com a destruição da Amazônia? Investigação aponta empresário no Pará apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/quem-lucra-com-a-destruicao-da-amazonia-investigacao-aponta-empresario-no-para/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/11/convertida_1320x768_images_-_2026-11-26T173853_275.jpg",
+      "data": "2026-12-06T18:37:29+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "bb07b00a477fe6a9f61fb004b57d7e0e",
       "titulo": "Comando Vermelho domina áreas de Belém e impõe regras",
@@ -12,63 +62,13 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "5f7aef4cc3673309c1befb88c11a0a41",
-      "titulo": "Circular e público celebram 13 anos de ocupação criativa em espaços de Belém",
-      "descricao": "Circular e público celebram 13 anos de ocupação criativa em espaços de Belém",
-      "link": "https://www.oliberal.com/cultura/circular-e-publico-celebram-13-anos-de-ocupacao-criativa-em-espacos-de-belem-1.1201542",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201545%3A1796428805%2Fcarimbo%CC%81-de-icoaraci-ed.novembro-2025-circular-Foto-Cla%CC%81udio%2520Ferreira%2520(365).jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T11:06:41.448638+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "fc836f7bf53611c36087f67a12eeb2a0",
-      "titulo": "‘Aplicação dos recursos precisa trazer resultados’, diz presidente do TRE-PA",
-      "descricao": "‘Aplicação dos recursos precisa trazer resultados’, diz presidente do TRE-PA",
-      "link": "https://www.oliberal.com/politica/aplicacao-dos-recursos-precisa-trazer-resultados-diz-presidente-do-tre-pa-1.1201419",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201426%3A1796411949%2FPRESIDENTE%2520%2520DO%2520TCE-FERNANDO%2520RIBEIRO.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T11:06:41.177569+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "2feae521e1bb768a66c9a93cbe6b1ffb",
-      "titulo": "Tarot revela quais signos podem ganhar mais dinheiro em 2027",
-      "descricao": "Tarot revela como será a vida financeira dos signos em 2027. Leitura do tarot indica oportunidades de crescimento, parcerias e alertas sobre gastos para a vida financeira dos 12 signos em 2027. O post Tarot revela quais signos podem ganhar mais dinheiro em 2027 apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/tarot-revela-quais-signos-podem-ganhar-mais-dinheiro-em-2027/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/11/subarasikiai-tarot-cards-7395644_1920.jpg",
-      "data": "2026-12-06T10:00:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "154981e387e70b5e20c913efcc1e5a48",
-      "titulo": "Círio de Outeiro chega à 73ª edição com novidades na programação",
-      "descricao": "Círio de Outeiro espera 5 mil fiéis; veja o que acontece até dia 8 Foto: Ricardo Amanajás / Diario do Pará. Círio de Nossa Senhora da Imaculada Conceição chega à 73ª edição em Outeiro, com expectativa de cinco mil fiéis e programação religiosa até 8 de dezembro. O post Círio de Outeiro chega à 73ª edição com novidades na programação apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/belem/cirio-de-outeiro-chega-a-73a-edicao-com-novidades-na-programacao/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/outeiro.jpg",
-      "data": "2026-12-06T09:08:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "0956405267d02c8c72867ddb7380b0ff",
-      "titulo": "Previsão do tempo hoje para Belém (PA): sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "descricao": "Previsão do tempo hoje em Belém g1 A previsão do tempo para este domingo (6) para Belém (PA) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo para amanhã em Belém, segunda (7) Para esta segunda (7), a previsão é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. Veja a previsão do tempo para os próximos dias em Belém (PA). Previsão do tempo nos próximos 8 dias em Belém g1 📱Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "id": "7aed8b15b75a6fe74d6a9b70efcaaa94",
+      "titulo": "Previsão do tempo hoje para Belém (PA): sol com algumas nuvens; chove rápido durante o dia e à noite",
+      "descricao": "Previsão do tempo hoje em Belém g1 A previsão do tempo para este domingo (6) para Belém (PA) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 34ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, pancadas de chuva e trovoadas. Previsão do tempo para amanhã em Belém, segunda (7) Para esta segunda (7), a previsão é de sol com algumas nuvens. Chove rápido durante o dia e à noite. Veja a previsão do tempo para os próximos dias em Belém (PA). Previsão do tempo nos próximos 8 dias em Belém g1 📱Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
       "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-belem-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
       "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/nbweB995JlTy-sYoStysfXNO7-k=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/o/42iCSyT8OgBhEwm2BFNg/previsao-tempo-bel-m-20261206-070210.jpeg",
+      "imagem": "https://s2-g1.glbimg.com/WyByaAUt6SoOKaR2H7R0Q41jfiA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/y/xdAHMKS1KbQ2dT35AKHQ/previsao-tempo-bel-m-20261206-130205.jpeg",
       "data": "2026-12-06T04:03:12+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "3875dd6eaaa89d884cea76ebfb7af0f4",
-      "titulo": "Remo vence AP e larga na frente na final do Parazão O Liberal de Basquete",
-      "descricao": "Remo vence AP e larga na frente na final do Parazão O Liberal de Basquete",
-      "link": "https://www.oliberal.com/esportes/remo-vence-ap-e-larga-na-frente-na-final-do-parazao-o-liberal-de-basquete-1.1201712",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201713%3A1796514563%2Fbasquete%2520cristino%2520martins.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T02:51:25.769190+00:00",
       "categoria": "PARÁ"
     },
     {
