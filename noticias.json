@@ -1,6 +1,76 @@
 {
-  "atualizado": "2026-12-06T19:25:31.567718+00:00",
+  "atualizado": "2026-12-07T01:21:02.333907+00:00",
   "noticias": [
+    {
+      "id": "2ffc731df63c3a4da91df3ccf3dc21f1",
+      "titulo": "'Acordo de paz com o aleatório': como conselho de sobrinho fez Abel chegar à sua melhor versão",
+      "descricao": "'Acordo de paz com o aleatório': como conselho de sobrinho fez Abel chegar à sua melhor versão",
+      "link": "https://www.oliberal.com/esportes/acordo-de-paz-com-o-aleatorio-como-conselho-de-sobrinho-fez-abel-chegar-a-sua-melhor-versao-1.1201890",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-07T01:21:01.010522+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "636ba640e0f79b659223dde1fdbcbf2d",
+      "titulo": "Casal tem alianças roubadas enquanto caminhava no bairro de Nazaré, em Belém",
+      "descricao": "Casal tem alianças roubadas enquanto caminhava no bairro de Nazaré, em Belém",
+      "link": "https://www.oliberal.com/policia/casal-tem-aliancas-roubadas-enquanto-caminhava-no-bairro-de-nazare-em-belem-1.1201872",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201891%3A1796603870%2Froubo%2520de%2520alian%C3%A7as.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-07T01:21:00.637520+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "8e1cdac9ea7ffb7c2754f1ff3fc456e3",
+      "titulo": "Da lanterna à final: Livinho recebe 10 de todos os jurados da 'Dança dos Famosos 2026'",
+      "descricao": "Da lanterna à final: Livinho recebe 10 de todos os jurados da 'Dança dos Famosos 2026'",
+      "link": "https://www.oliberal.com/cultura/da-lanterna-a-final-livinho-recebe-10-de-todos-os-jurados-da-danca-dos-famosos-2026-1.1201893",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-07T01:21:00.354556+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "a4e8b0122a21540344fb9f8a52bc3350",
+      "titulo": "Siriricando, Tarado em Você e Litraço: 17 blocos podem ser proibidos",
+      "descricao": "Projeto de lei em São Paulo pretende restringir blocos carnavalescos com nomes de conotação sexual. Fotos: Frâncio de Holanda | Reprodução/Câmara Municipal de São Paulo Projeto apresentado na Câmara Municipal de São Paulo cita blocos como Tarado em Você e Siriricando e coloca em discussão a liberdade de expressão nas manifestações carnavalescas. O post Siriricando, Tarado em Você e Litraço: 17 blocos podem ser proibidos apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/cotidiano/siriricando-tarado-em-voce-e-litraco-17-blocos-podem-ser-proibidos/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Vereadora-Rute-Costa-3.jpg",
+      "data": "2026-12-07T01:00:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "0a8f2e2263ed31e0a265185f379cf625",
+      "titulo": "Ensaio nu de Neto Jay, terceiro colocado no Mister Brasil Universo 2026, repercute nas redes",
+      "descricao": "Neto Jay, de 25 anos, representou a Paraíba e conquistou o terceiro lugar no Mister Brasil Universo 2026. Foto: Reprodução/Instagram @neetojay Natural de Salvador, o modelo, ator e influenciador digital de 25 anos representou a Paraíba no concurso de beleza masculina e conquistou um lugar no pódio. O post Ensaio nu de Neto Jay, terceiro colocado no Mister Brasil Universo 2026, repercute nas redes apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/entretenimento/ensaio-nu-de-neto-jay-terceiro-colocado-no-mister-brasil-universo-2026-repercute-nas-redes/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/snapgram.io_DYN8sFqSNVL.mp4",
+      "data": "2026-12-07T00:24:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "69c066d1337bed4642760013b2a5a532",
+      "titulo": "Concurso da Guarda de Marituba: inscrições para 60 vagas terminam nesta terça, 8",
+      "descricao": "Inscrições para concurso da Guarda Civil de Marituba terminam nesta terça-feira, 8. Patrick Santos Terminam nesta terça-feira (8) as inscrições para o concurso público da Guarda Civil Municipal de Marituba, na Grande Belém. O certame oferece 60 vagas, sendo seis reservadas a pessoas com deficiência. As inscrições são feitas exclusivamente pelo site da organizadora, o Centro de Extensão, Treinamento e Aperfeiçoamento Profissional (Cetap). A remuneração é de R$ 1.800, acrescida das vantagens legais, para 40 horas semanais, com possibilidade de escala ou plantão. ✅ Clique e siga o canal do g1 PA no WhatsApp O concurso começou em 2025 e foi retomado em 21 de outubro de 2026, com a reabertura das inscrições e a publicação de um novo edital. Para concorrer, é preciso ter: ensino médio completo; idade entre 18 e 50 anos; Carteira Nacional de Habilitação (CNH) a partir da categoria B; altura mínima de 1,60 metro (homens) ou 1,55 metro (mulheres); os demais requisitos do edital. O processo tem duas etapas. A primeira reúne prova objetiva de múltipla escolha, avaliação física, avaliação psicológica, avaliação antropométrica e médica e investigação de antecedentes pessoais. A segunda é o Curso de Formação Profissional de Guarda Civil Municipal. Agora no g1 Conforme a necessidade do serviço, o trabalho poderá ser em escala ou plantão. A Guarda Civil Municipal atua na proteção de bens, serviços e instalações públicas do município. 📝 Serviço Vagas: 60, sendo 6 para pessoas com deficiência Inscrições: até 8 de dezembro de 2026 Taxa: R$ 75 Salário inicial: R$ 1.800, mais vantagens legais Jornada: 40 horas semanais Prova objetiva: 14 de fevereiro de 2027 VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/06/concurso-da-guarda-de-marituba-inscricoes-para-60-vagas-terminam-nesta-terca-8.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/oW1UOAiPgnwk_1GOFbg3H9SnjMQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Q/b/KT6x4zShAvJNkBj3kF8Q/image-2026-12-06t195520.891.png",
+      "data": "2026-12-06T23:02:14+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "bdc5f3672baac4b9d91fa0564e522efd",
+      "titulo": "Três pessoas, entre elas uma criança, morrem em acidente na BR-230 no Pará",
+      "descricao": "Acidente entre caminhonetes deixa três mortos na BR-230 no Pará. Reprodução/redes sociais Um acidente entre duas caminhonetes deixou três pessoas mortas, entre elas uma criança de 3 anos, neste sábado (5), na BR-230, a Transamazônica, em São João do Araguaia. Outras duas pessoas ficaram feridas e foram socorridas. O acidente foi registrado perto da entrada da estrada vicinal Casa Branca, na Vila Primeiro de Março. Não há informações sobre o estado de saúde dos feridos. ✅ Clique e siga o canal do g1 PA no WhatsApp Equipes do Corpo de Bombeiros e a polícia atuaram na ocorrência. Uma das faixas da rodovia BR-230 precisou ser interditada para o trabalho policial, e o trânsito ficou lento no local. Agora no g1 Segundo a Polícia Civil, as providências iniciais foram realizadas pela delegacia de São Domingos do Araguaia. A delegacia de São João do Araguaia, responsável pela área onde ocorreu o acidente, dará continuidade à apuração do caso. VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/06/acidente-entre-caminhonetes-deixa-tres-mortos-na-br-230-no-para.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/O1fhhG-gz3ILmBQUGV8oqMcHRrQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/U/B/LzpfsITmCceuB8ed32oA/design-sem-nome-14-.png",
+      "data": "2026-12-06T21:48:50+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "041a3cee38b82ce54dd40bbf09a12007",
       "titulo": "Homem morre após troca de tiros com PM em Bragança",
@@ -9,76 +79,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.213628%3A1796582807%2FWhatsApp%2520Image%25202019-11-18%2520at%252018.16.19.jpeg%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-06T19:25:28.245458+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "7077523d34fa5746d2c6cf29cece22a8",
-      "titulo": "Maranhense é encontrada morta dentro de residência no Pará",
-      "descricao": "Maranhense é encontrada morta dentro de residência no Pará",
-      "link": "https://www.oliberal.com/policia/maranhense-e-encontrada-morta-dentro-de-residencia-no-para-1.1201808",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1166253%3A1796583493%2Fdownload.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T19:25:28.029546+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "0e06bada963d1abc13ae992d318a5e50",
-      "titulo": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
-      "descricao": "Gilmar propõe regra que pode levar julgamento do caso Master para o plenário",
-      "link": "https://www.oliberal.com/politica/gilmar-propoe-regra-que-pode-levar-julgamento-do-caso-master-para-o-plenario-1.1201810",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T19:25:27.644642+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "048d664173022ec10cb61d72f8369537",
-      "titulo": "Mister Brasil 2026, Ian Aguiar fala sobre bissexualidade após rumores de romance",
-      "descricao": "Eleito Mister Brasil Universo 2026, Ian Aguiar falou sobre sua orientação sexual. Fotos: Reprodução/Instagram Apontado como affair de Lucas Guimarães, modelo paraense afirmou que nunca escondeu sua orientação sexual e defendeu o direito à privacidade. O post Mister Brasil 2026, Ian Aguiar fala sobre bissexualidade após rumores de romance apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/mister-brasil-2026-ian-aguiar-fala-sobre-bissexualidade-apos-rumores-de-romance/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Ian-Aguiar-1.jpg",
-      "data": "2026-12-06T18:42:31+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e4221b87165c228ef4fa93ca0c165026",
-      "titulo": "Quem lucra com a destruição da Amazônia? Investigação aponta empresário no Pará",
-      "descricao": "Além do El Niño: investigação aponta responsabilidades econômicas pelas queimadas na Amazônia Investigação do site O Joio e O Trigo identificou empresário do agronegócio multado pelo Ibama em quase R$ 50 milhões por queimadas no Pará. O post Quem lucra com a destruição da Amazônia? Investigação aponta empresário no Pará apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/para/quem-lucra-com-a-destruicao-da-amazonia-investigacao-aponta-empresario-no-para/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/11/convertida_1320x768_images_-_2026-11-26T173853_275.jpg",
-      "data": "2026-12-06T18:37:29+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "bb07b00a477fe6a9f61fb004b57d7e0e",
-      "titulo": "Comando Vermelho domina áreas de Belém e impõe regras",
-      "descricao": "Comando Vermelho domina áreas de Belém e impõe regras",
-      "link": "https://www.oliberal.com/policia/comando-vermelho-domina-areas-da-periferia-de-belem-e-imp-e-regras-a-moradores-1.1201286",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1201293%3A1796399705%2Fmarituba.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-06T11:06:41.726726+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "7aed8b15b75a6fe74d6a9b70efcaaa94",
-      "titulo": "Previsão do tempo hoje para Belém (PA): sol com algumas nuvens; chove rápido durante o dia e à noite",
-      "descricao": "Previsão do tempo hoje em Belém g1 A previsão do tempo para este domingo (6) para Belém (PA) é de sol com algumas nuvens. Chove rápido durante o dia e à noite. As máximas são de 34ºC e as mínimas de 25ºC. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol e chuva. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, pancadas de chuva e trovoadas. Previsão do tempo para amanhã em Belém, segunda (7) Para esta segunda (7), a previsão é de sol com algumas nuvens. Chove rápido durante o dia e à noite. Veja a previsão do tempo para os próximos dias em Belém (PA). Previsão do tempo nos próximos 8 dias em Belém g1 📱Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
-      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/06/previsao-do-tempo-hoje-para-belem-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/WyByaAUt6SoOKaR2H7R0Q41jfiA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/y/xdAHMKS1KbQ2dT35AKHQ/previsao-tempo-bel-m-20261206-130205.jpeg",
-      "data": "2026-12-06T04:03:12+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "2a16e927e52b944363af87ce65ec870d",
-      "titulo": "Homem ligado a facção criminosa é preso suspeito de ameaçar e extorquir comerciantes na Grande Belém",
-      "descricao": "Incêndio destrói ônibus na PA 125 Um homem suspeito de ameaçar e extorquir comerciantes e vendedores em três municípios da Região Metropolitana de Belém foi preso durante uma operação da Polícia Civil. O investigado foi localizado no bairro do Tenoné, na capital paraense. Segundo as investigações, o homem teria ligação com uma facção criminosa do Rio de Janeiro que cobra taxas ilegais de comerciantes e vendedores mediante violência em bairros de Belém, Ananindeua e Marituba. A Divisão de Repressão ao Crime Organizado (DRCO) identificou ainda que o suspeito recebia, na própria conta bancária, dinheiro proveniente do tráfico de drogas. Além da prisão, a Justiça determinou o cumprimento de um mandado de busca e apreensão e o bloqueio de mais de R$ 50 mil em contas ligadas ao investigado. ✅ Receba as notícias do g1 Pará direto no WhatsApp Agora no g1 VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/05/homem-ligado-a-faccao-criminosa-e-preso-suspeito-de-ameacar-e-extorquir-comerciantes-na-grande-belem.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/50pRgTW99lSdKdrlp4pv1rvUG9c=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/99/20/15312099",
-      "data": "2026-12-05T22:42:43+00:00",
       "categoria": "PARÁ"
     }
   ]
