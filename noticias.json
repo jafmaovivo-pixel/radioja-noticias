@@ -1,6 +1,76 @@
 {
-  "atualizado": "2026-12-14T23:48:51.537101+00:00",
+  "atualizado": "2026-12-15T17:29:28.033808+00:00",
   "noticias": [
+    {
+      "id": "e44ee5267ed52d001df994a8dff6aee6",
+      "titulo": "Prefeitura confirma terceira morte e relato de exposição à fumaça em Santarém",
+      "descricao": "Prefeitura confirma terceira morte e relato de exposição à fumaça em Santarém",
+      "link": "https://www.oliberal.com/para/prefeitura-confirma-terceira-morte-e-relato-de-exposicao-a-fumaca-em-santarem-1.1204616",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1200835%3A1796306965%2FWhatsApp%2520Image%25202026-12-03%2520at%252010.43.12.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-15T17:29:25.503534+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "fdc1c3654fa92d79e240b369d01694aa",
+      "titulo": "Em ato, servidores públicos de Belém cobram reajuste salarial e data-base",
+      "descricao": "Em ato, servidores públicos de Belém cobram reajuste salarial e data-base",
+      "link": "https://www.oliberal.com/belem/em-ato-servidores-publicos-de-belem-cobram-reajuste-salarial-e-data-base-1.1204618",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1204629%3A1797351917%2F20261215ATUPROTESTOPREFEITURADEBELEM%2520-%2520IVAN%2520DUARTE%2520(2).jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-15T17:29:25.291251+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "17562f91ef306f25a6cdad5750c22711",
+      "titulo": "Prefeitura exonera assessor suspeito de matar coletor de lixo atropelado no Pará",
+      "descricao": "Prefeitura exonera assessor suspeito de matar coletor de lixo atropelado no Pará",
+      "link": "https://www.oliberal.com/policia/prefeitura-exonera-assessor-suspeito-de-matar-coletor-de-lixo-atropelado-no-para-1.1204643",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1204647%3A1797354157%2FWhatsApp%2520Image%25202026-12-15%2520at%252014.02.31.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-15T17:29:24.933979+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "ab191e8a479b4dcbb69d4e470a66c454",
+      "titulo": "Relembre o crime que abalou Belém: A cafetina peruana morta estrangulada na Praça da República",
+      "descricao": "Em 1942, um crime bárbaro chocou Belém: a peruana Izabel Tejada y Perez, conhecida cafetina, foi encontrada morta estrangulada em casa. Foto: Ilustração feita com IA Em 1942, um crime bárbaro chocou Belém: a peruana Izabel Tejada y Perez, conhecida cafetina, foi encontrada morta estrangulada em casa. O post Relembre o crime que abalou Belém: A cafetina peruana morta estrangulada na Praça da República apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/belem/relembre-o-crime-que-abalou-belem-a-cafetina-peruana-morta-estrangulada-na-praca-da-republica/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/CASO-IZABEL-TEJADA-PRACA-DA-REPUBLICA-BELEM-2-1.jpg",
+      "data": "2026-12-15T17:10:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "b8cb473a98ea8d0ce52df14c5bd03892",
+      "titulo": "Mulheres podem ganhar auxílio menopausa e até três dias de folga; entenda",
+      "descricao": "Proposta apresentada por Tabata Amaral prevê assistência financeira e medidas de proteção no trabalho. - Foto reprodução: Marina Ramos / Câmara dos Deputados Proposta prevê auxílio menopausa e folgas remuneradas para trabalhadoras. O post Mulheres podem ganhar auxílio menopausa e até três dias de folga; entenda apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/brasil/mulheres-podem-ganhar-auxilio-menopausa-e-ate-tres-dias-de-folga-entenda/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_07608f_cong_materia_manual_img20261208164030093med.jpg",
+      "data": "2026-12-15T17:06:48+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "93f7050e8546d49a6ad23984feb05c3a",
+      "titulo": "Governo do Pará divulga calendário para matrícula escolar de 2027; veja datas e documentos",
+      "descricao": "Governo do Pará divulga calendário para matrícula escolar de 2027 Pedro Guerreiro/ Ag. Pará A Secretaria de Estado de Educação do Pará (Seduc) divulgou o cronograma oficial de matrículas e rematrículas para o ano letivo de 2027 na rede estadual de ensino. Ao todo, estão sendo ofertadas cerca de 173 mil vagas. O processo começa nesta quarta-feira (16) com o início das rematrícula para os estudantes que já frequentam as escolas estaduais. Para os novos alunos, o prazo de inscrição terá início no dia 11 de janeiro de 2027. Todo o procedimento deve ser feito de forma virtual. Clique aqui para acessar o portal de matrículas da Seduc. Cerca de 80% das vagas serão destinadas a estudantes vindos das redes municipais de ensino, garantidas por meio de acordos de colaboração entre o governo estadual e as prefeituras. O restante das vagas será aberto à demanda geral de novos estudantes. ✅ Clique e siga o canal do g1 Pará no WhatsApp Quem é considerado \"novo aluno\"? De acordo com as diretrizes da Seduc, enquadram-se na categoria de novos estudantes aqueles que: São oriundos de escolas particulares ou da rede federal; Vêm de instituições de ensino de outros estados; Deixaram de estudar na rede pública estadual em anos anteriores a 2026 e desejam retornar. Como fazer a inscrição e documentos necessários Os responsáveis pelos estudantes menores de idade, ou os próprios alunos, caso sejam maiores de 18 anos, devem acessar o site oficial de matrículas da Seduc para realizar o cadastro. Para preencher o formulário online, é necessário os seguintes documentos: RG e CPF (do aluno e do responsável); Comprovante de residência atualizado; Certidão de nascimento; Histórico escolar ou ressalva. Confirmação de matrícula Após concluir a solicitação na plataforma, o usuário deve acompanhar o andamento do processo no próprio site. Ao acessar a aba \"Cadastro\", o sistema informará o status da solicitação, indicando a escola designada, a série e o turno do estudante. A confirmação das matrículas ocorrerá entre os dias 28 de dezembro de 2026 e 29 de janeiro de 2027. Confira o cronograma completo: Rematrículas (veteranos): de 16 a 23 de dezembro de 2026; Matrículas para novos alunos: de 11 a 24 de janeiro de 2027; Período de confirmação de matrícula: de 28 de dezembro de 2026 a 29 de janeiro de 2027. Agora no g1 Vídeos com as principais notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/15/governo-do-para-divulga-calendario-para-matricula-escolar-de-2027-veja-datas-e-documentos.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/gHrVP1fNuvpBUkvqKQ9XRqR__WU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/W/u2O8tBTXGvODAXogQ4BA/matriculas-seduc.jpg",
+      "data": "2026-12-15T16:54:05+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "599308d0430692247425b0b470cebd08",
+      "titulo": "Homem é preso suspeito de estuprar criança em Marabá",
+      "descricao": "Homem é preso suspeito de estuprar criança em Marabá PMPA Um homem foi preso suspeito de estuprar uma criança em Marabá, no sudeste do Pará. Segundo a Polícia Militar, o crime aconteceu em uma casa no núcleo Nova Marabá, onde o suspeito morava com a família da vítima. 📲 Clique e siga o canal do g1 Pará no WhatsApp A mãe da menina flagrou o abuso e denunciou o caso à polícia. Após fugir do local, o homem foi localizado por policiais militares no núcleo São Félix. Ele foi encaminhado à Delegacia Especializada no Atendimento à Criança e ao Adolescente (Deaca), onde permanece preso à disposição da Justiça. O caso será investigado pela Polícia Civil. Agora no g1 Vídeos com as principais notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/15/homem-e-preso-suspeito-de-estuprar-crianca-em-maraba.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/x2yBZoItbsurXNLUmcjBSdCr-EI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/3/3DK0vaQxm9Qx2r1CFfgA/whatsapp-image-2026-12-15-at-12.56.09.jpeg",
+      "data": "2026-12-15T16:13:41+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "a109cc5749aada5fb68b2fe3ee50f178",
       "titulo": "Fernanda Torres negocia para atuar com Penélope Cruz e Cate Blanchett em filme de Todd Haynes",
@@ -9,76 +79,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-14T23:48:50.414679+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "4889a8671c18ef018b39d7cc6bffb27a",
-      "titulo": "Rússia anuncia cessar-fogo para feriados, mas Kiev é advertida sobre retaliações",
-      "descricao": "Rússia anuncia cessar-fogo para feriados, mas Kiev é advertida sobre retaliações",
-      "link": "https://www.oliberal.com/mundo/russia-anuncia-cessar-fogo-para-feriados-mas-kiev-e-advertida-sobre-retaliacoes-1.1204433",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-14T23:48:50.102017+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "05d9a378397fa23b13d12a1713a13fb7",
-      "titulo": "Decatleta Mayron Lucas dos Santos Gomes morre aos 22 anos, vítima de acidente vascular cerebral",
-      "descricao": "Decatleta Mayron Lucas dos Santos Gomes morre aos 22 anos, vítima de acidente vascular cerebral",
-      "link": "https://www.oliberal.com/esportes/decatleta-mayron-lucas-dos-santos-gomes-morre-aos-22-anos-vitima-de-acidente-vascular-cerebral-1.1204435",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-14T23:48:49.778003+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "bba1f495de51464d32a35cfb6f019536",
-      "titulo": "Escolas estaduais do Pará terão 173 mil vagas; veja como se matricular",
-      "descricao": "Pará terá 173 mil vagas nas escolas estaduais; veja quem pode se inscrever A Seduc divulgou o calendário de matrículas e rematrículas de 2027 na rede estadual do Pará, com cerca de 173 mil vagas e processo totalmente online. O post Escolas estaduais do Pará terão 173 mil vagas; veja como se matricular apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/para/escolas-estaduais-do-para-terao-173-mil-vagas-veja-como-se-matricular/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/20261214144337-GC00081103-F00328279.webp",
-      "data": "2026-12-14T23:43:12+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "8d7cbf6515bea37c6789631e0d11a0d5",
-      "titulo": "Comprar 2 kg de carne em Belém já custa quase dois dias de salário",
-      "descricao": "Carne bovina sobe R$ 7,96 em um ano e chega a R$ 49,69 em Belém O quilo da carne bovina de primeira chegou a R$ 49,69 em Belém em novembro, alta de 19,08% em 12 meses, segundo levantamento do DIEESE/PA e da Conab. O post Comprar 2 kg de carne em Belém já custa quase dois dias de salário apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/belem/comprar-2-kg-de-carne-em-belem-ja-custa-quase-dois-dias-de-salario/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/09/convertida_1320x768_images_-_2026-09-03T172804_306.jpg",
-      "data": "2026-12-14T23:35:48+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "ee6972f59a81efcc1b029bebfe5ba40c",
-      "titulo": "Faculdade do Pará é condenada a devolver dinheiro de alunos de cursos sem autorização do MEC",
-      "descricao": "Fachada do Ministério da Educação (MEC). Geraldo Magela/Agência Senado O Tribunal Regional Federal da 1ª Região (TRF1) condenou o Instituto Brasileiro de Educação Avançada Kerigma (Ibek), no Pará, a ressarcir despesas e pagar indenizações por danos morais a ex-alunos de cursos de graduação, pós-graduação e mestrado oferecidos sem credenciamento do Ministério da Educação (MEC). O tribunal também determinou que o representante legal da instituição pague R$ 100 mil de indenização por danos morais coletivos. A decisão foi divulgada pelo Ministério Público Federal (MPF) na sexta-feira (11). O g1 tenta contato com a faculdade. Cursos irregulares De acordo com o MPF, o instituto utilizava o nome “Faculdade Ibek” para oferecer cursos de bacharelado, licenciatura, pós-graduação e mestrado, apesar de não integrar a lista de instituições autorizadas pelo MEC. A publicidade da instituição levava os estudantes a acreditar que os cursos oferecidos tinham validade acadêmica. Em primeira instância, a Justiça Federal condenou o instituto por infração à legislação educacional e publicidade enganosa, mas negou os pedidos de ressarcimento aos alunos, de indenização por danos morais coletivos e de responsabilização pessoal do dirigente. O MPF recorreu da sentença e o TRF1 acolheu os três pedidos. A decisão seguiu o entendimento do Superior Tribunal de Justiça (STJ) de que não é necessária a comprovação de um prejuízo concreto para a caracterização do dano moral coletivo. Os R$ 100 mil referentes à indenização coletiva serão destinados ao Fundo de Defesa de Direitos Difusos, que financia projetos de proteção ao consumidor, ao meio ambiente e a outros direitos da coletividade. Como solicitar o ressarcimento Segundo o MPF, os ex-alunos prejudicados poderão solicitar o ressarcimento das despesas e a indenização por danos morais no próprio processo, sem a necessidade de ingressar com uma nova ação judicial. Para isso, os estudantes devem reunir documentos que comprovem o vínculo com a instituição, como: - Contrato de prestação de serviços educacionais; - Comprovantes de pagamento de matrícula e mensalidades; - Histórico escolar; - Documentos que comprovem os prejuízos sofridos. Com a documentação, os interessados devem procurar a Defensoria Pública da União (DPU) ou um advogado particular para formalizar o pedido junto à Justiça Federal. ✅ Receba as notícias do g1 Pará direto no WhatsApp Agora no g1 VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/14/faculdade-do-para-e-condenada-a-devolver-dinheiro-de-alunos-de-cursos-sem-autorizacao-do-mec.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/8oGB_mSZUh619Yy22iiVpSi4FOg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/5/yBSIRTRZypWKWfl9bLaw/33153971148-50564fc4dc-k.jpg",
-      "data": "2026-12-14T22:16:37+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "4faed982cdf054d3c1fea605f1f5368f",
-      "titulo": "Operação em Altamira prende suspeito de envolvimento no assassinato de vendedor de lanches",
-      "descricao": "Suspeito de matar vendedor de lanches é preso em Altamira A Polícia Civil deflagrou, na manhã desta segunda-feira, 14, a \"Operação Último Pedido\" no município de Altamira, na região sudoeste do estado. A ação policial resultou na prisão de um homem suspeito de envolvimento no assassinato do vendedor de lanches Antônio Jefferson Pereira Ferreira, de 31 anos, ocorrido no dia 14 de novembro deste ano. Ao todo, a operação cumpriu um mandado de prisão preventiva e oito mandados de busca e apreensão. O suspeito preso foi identificado como Sebastião Alves de Almeida Júnior. Ele foi localizado pelos agentes dentro da residência, no bairro Santa Benedita, e conduzido à Seccional Urbana de Altamira. ✅ Receba as notícias do g1 Pará direto no WhatsApp Relembre o caso O homicídio aconteceu na madrugada de 14 de novembro, no centro de Altamira. A vítima, Antônio Jefferson, guardava o trailer de lanches no estacionamento de um lava-jato quando foi abordada por dois homens em uma motocicleta. Ele foi atingido por diversos disparos de arma de fogo e morreu no local. De acordo com as investigações lideradas pela Delegacia de Homicídios de Altamira, Sebastião Alves de Almeida Júnior participou da logística do crime. Ele é apontado como o proprietário do veículo que deu apoio aos executores. A polícia informou que Sebastião permaneceu nas proximidades do lava-jato no momento dos disparos. Logo após o assassinato, os dois atiradores teriam se escondido na casa do investigado, no bairro Santa Benedita. Apreensões e continuidade das investigações Durante as buscas realizadas nesta manhã, os policiais apreenderam o carro de Sebastião, supostamente usado no apoio ao crime, uma arma de fogo, munições e aparelhos celulares. A operação foi realizada em conjunto pela Delegacia de Homicídios de Altamira e pela Superintendência Regional do Xingu, com o reforço da Delegacia de Homicídios de Belém. A Polícia Civil informou que o caso segue sob investigação para identificar, localizar e prender os dois executores do crime, que continuam foragidos. Suspeito de matar vendedor de lanches é preso em Altamira Reprodução/ PCPA Vídeos com as principais notícias do Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/14/operacao-em-altamira-prende-suspeito-de-envolvimento-no-assassinato-de-vendedor-de-lanches.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/oLYiHxVt4ldR_GUuVnBsWS7e1wY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/K/B/dQscSOQBqAPRyIkFBZaQ/design-sem-nome-6-.jpg.jpeg",
-      "data": "2026-12-14T22:09:10+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "24b0de6c016b3f81d8908877546c16b4",
-      "titulo": "Trump não descarta novos ataques ao Irã e afirma que país está enfraquecido",
-      "descricao": "Trump não descarta novos ataques ao Irã e afirma que país está enfraquecido",
-      "link": "https://www.oliberal.com/mundo/trump-nao-descarta-novos-ataques-ao-ira-e-afirma-que-pais-esta-enfraquecido-1.1204108",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-14T05:47:04.868289+00:00",
       "categoria": "PARÁ"
     }
   ]
