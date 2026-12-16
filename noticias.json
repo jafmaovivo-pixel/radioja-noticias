@@ -1,6 +1,76 @@
 {
-  "atualizado": "2026-12-16T08:07:45.879977+00:00",
+  "atualizado": "2026-12-16T19:01:17.679786+00:00",
   "noticias": [
+    {
+      "id": "c2ebc4760a71df075383b5e0cf379ef6",
+      "titulo": "Fifa quer mudar formato do Prêmio da Paz após polêmica envolvendo Donald Trump",
+      "descricao": "Fifa quer mudar formato do Prêmio da Paz após polêmica envolvendo Donald Trump",
+      "link": "https://www.oliberal.com/esportes/fifa-quer-mudar-formato-do-premio-da-paz-apos-polemica-envolvendo-donald-trump-1.1205060",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-16T19:01:16.311660+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "6cef4cdabf1f9d4ac31f3a9cba03a46b",
+      "titulo": "Pressão do governo Lula faz Câmara adiar votação da PEC da Maioridade Penal para o próximo ano",
+      "descricao": "Pressão do governo Lula faz Câmara adiar votação da PEC da Maioridade Penal para o próximo ano",
+      "link": "https://www.oliberal.com/politica/pressao-do-governo-lula-faz-camara-adiar-votacao-da-pec-da-maioridade-penal-para-o-proximo-ano-1.1205061",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-16T19:01:16.079311+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "bcf8fedf52116eac78029f1c229b7644",
+      "titulo": "Homem é preso suspeito de agredir companheira com copo de vidro, em Castanhal",
+      "descricao": "Homem é preso suspeito de agredir companheira com copo de vidro, em Castanhal",
+      "link": "https://www.oliberal.com/policia/homem-e-preso-suspeito-de-agredir-companheira-com-copo-de-vidro-em-castanhal-1.1205062",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205063%3A1797446820%2FHomem%2520%C3%A9%2520preso%2520suspeito%2520de%2520agredir%2520companheira%2520com%2520copo%2520de%2520vidro%2C%2520em%2520Castanhal.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-16T19:01:15.808600+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "24430a01be90a54c1a64b3417f9c8330",
+      "titulo": "Após recompensa de R$ 10 mil, mãe entrega filho que pichou Havan",
+      "descricao": "Dona da Havan oferece R$ 10 mil para quem identificar homens que picharam Estátua. Foto: Reprodução Mãe de adolescente flagrado pichando a Estátua da Liberdade da Havan, em Macapá, apresentou o filho à polícia após a empresa oferecer recompensa de R$ 10 mil. O post Após recompensa de R$ 10 mil, mãe entrega filho que pichou Havan apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/apos-recompensa-de-r-10-mil-mae-entrega-filho-que-pichou-havan/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_luciano-hang-11-1300x731-1.jpg",
+      "data": "2026-12-16T18:50:02+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "d39e72434da26b13099402896ac3ae55",
+      "titulo": "Bairro mais novo de Belém supera Umarizal e Nazaré e tem 97,8% dos domicílios em apartamentos",
+      "descricao": "Blocos de conjuntos habitacionais também entram na conta dos apartamentos do Censo. Foto: Reprodução/Google Maps Levantamento com dados do Censo 2022 aponta que conjuntos habitacionais podem explicar a liderança de um bairro onde a renda média do responsável pelo domicílio é de R$ 1.210. O post Bairro mais novo de Belém supera Umarizal e Nazaré e tem 97,8% dos domicílios em apartamentos apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/bairro-mais-novo-de-belem-supera-umarizal-e-nazare-e-tem-978-dos-domicilios-em-apartamentos/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/bairro-antonio-lemos.webp",
+      "data": "2026-12-16T18:41:33+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "2d21e9d0326c5ec16346743fb72fb806",
+      "titulo": "Estágio e aprendizagem: CIEE oferece mais de 100 vagas no Pará",
+      "descricao": "Estudantes têm oportunidades de estágio e aprendizagem pelo CIEE Foto: Divulgação O Centro de Integração Empresa-Escola (CIEE) está com 111 vagas abertas no Pará nos programas de estágio e aprendizagem. A informação foi divulgada nesta segunda-feira (14). As vagas de estágio são para estudantes de administração, educação, contabilidade, informática e saúde, entre outras áreas. Já as de aprendizagem são nas áreas administrativa, logística, auxiliar de produção e indústria. Segundo o CIEE, as oportunidades são uma forma de ter o primeiro contato com o ambiente de trabalho, desenvolver habilidades e ganhar experiência prática. Os programas também permitem conciliar o aprendizado da sala de aula com a rotina do mercado de trabalho. Como se inscrever Para participar dos processos seletivos, o interessado precisa estar matriculado em uma instituição de ensino e manter o cadastro atualizado no portal do CIEE. A recomendação é acompanhar as oportunidades com frequência, porque novas vagas são cadastradas conforme a demanda das empresas parceiras. ✅ Clique e siga o canal do g1 Pará no WhatsApp Quem preferir atendimento presencial pode ir à unidade do CIEE em Belém, no edifício Síntese 21, na avenida Conselheiro Furtado, 2865, loja 2, bairro Cremação. O atendimento é de segunda a sexta-feira, das 9h às 16h. LEITA TAMBÉM Vagas de emprego, estágio e mais oportunidades no Pará em dezembro VÍDEOS com as principais notícias do Pará Acesse outras notícias do estado no g1 Pará.",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/16/estagio-e-aprendizagem-ciee-oferece-mais-de-100-vagas-no-para.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/lCBRXXJrI-9ZVkIAfPq_EvASDVo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/1/v/YVVqrAQqS1Y5bPtCSbCw/estdante-estagio.jpg",
+      "data": "2026-12-16T13:44:44+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "d21160934c1a0cc4e8a5b5a3bced6c52",
+      "titulo": "Comunidade quilombola denuncia abandono de escola no PA: 'teto danificado, calor intenso e falta de carteiras'",
+      "descricao": "Comunidade quilombola denuncia abandono de escola em Moju: 'teto danificado, calor intenso e falta de carteiras' Arquivo pessoal Moradores da comunidade quilombola África, em Moju, no nordeste do Pará, denunciam as condições da Escola Bento Lima de Oliveira. Vídeos enviados ao g1 mostram problemas na estrutura da unidade, como partes do forro do teto danificadas, placas soltas e trechos do piso com cerâmicas quebradas ou ausentes. Além dos problemas estruturais, estudantes enfrentam salas superlotadas, falta de carteiras e calor excessivo, segundo uma moradora da comunidade, que tem um filho matriculado na escola. \"É uma situação muito difícil que os alunos e a comunidade têm passado. A escola está há muito tempo sem reforma. O número de alunos é muito grande, as turmas estão sempre superlotadas e o calor é excessivo\", relatou. ✅ Clique e siga o canal do g1 Pará no WhatsApp A Escola Bento Lima de Oliveira é municipal, mas também recebe estudantes do ensino médio, etapa de responsabilidade do governo do Estado. Na unidade, são atendidos alunos do ensino fundamental, sob responsabilidade do município, e do ensino médio. Em nota, a prefeitura de Moju informou que \"lamenta a situação apresentada e informa que a unidade escolar já está contemplada no planejamento de obras para 2027, com Ordem de Serviço prevista para execução da reforma\". Leia ao final a nota na íntegra. O g1 também entrou em contato com a Secretaria de Estado de Educação do Pará (Seduc) pedindo um posicionamento sobre o caso, mas não obteve retorno até a última atualização da reportagem. Ainda segundo a moradora, a comunidade já procurou a Prefeitura de Moju para cobrar melhorias. Ela afirma que recebeu a informação de que a reforma seria realizada ainda em 2026, depois das eleições, mas, até o momento, não houve início das obras nem apresentação de um cronograma. \"Informaram que iriam fazer a reforma este ano, logo depois das eleições, mas até agora nada. Não deram nenhum prazo, nenhuma data para o início dessa reforma\", afirmou. A comunidade cobra providências das autoridades responsáveis para melhorar a estrutura da escola e garantir condições adequadas de ensino aos estudantes. Nota da prefeitura na íntegra NOTA DE ESCLARECIMENTO A Prefeitura Municipal de Moju vem a público se manifestar sobre o vídeo que circula nas redes sociais, no qual são denunciados problemas na estrutura da Escola Municipal Bento Lima de Oliveira, localizada na comunidade quilombola África. A Prefeitura lamenta a situação apresentada e informa que a unidade escolar já está contemplada no planejamento de obras para 2027, com Ordem de Serviço prevista para execução da reforma. A gestão esclarece que aguarda o encerramento do ano letivo para iniciar os serviços, garantindo maior segurança para alunos, professores e demais profissionais da comunidade escolar durante a realização das intervenções. A reforma contemplará a adequação da escola ao novo padrão adotado pelo município, incluindo instalação de telhas termoacústicas, climatização das salas de aula e recuperação dos espaços internos. A Prefeitura de Moju reafirma seu compromisso com a melhoria da infraestrutura da rede municipal de ensino e com a oferta de ambientes escolares mais adequados para estudantes e profissionais da educação. Prefeitura de Moju. Vídeos com as principais notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/16/comunidade-quilombola-denuncia-abandono-de-escola-em-moju-teto-danificado-calor-intenso-e-falta-de-carteiras.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/Y7kPnO9LET9Nre6pibjrNHJPnZI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/A/AJVyszTEeaBB4AJze8xg/whatsapp-image-2026-12-16-at-10.37.11.jpeg",
+      "data": "2026-12-16T13:43:48+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "fbbad91054d052755211d2cad770e780",
       "titulo": "Empresário morre após colisão entre kombi e carreta na BR-287, no sul do Pará",
@@ -9,76 +79,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1204834%3A1797384343%2Fgiroflex-pol%C3%ADcia.jpg%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-16T08:07:44.679284+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "8a357726aac2673db89ede7ce217f4be",
-      "titulo": "Cachorro é morto a tiros pelo vizinho após latir em Capanema",
-      "descricao": "Cachorro é morto a tiros pelo vizinho após latir em Capanema",
-      "link": "https://www.oliberal.com/policia/cachorro-e-morto-a-tiros-pelo-vizinho-apos-latir-em-capanema-1.1204835",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1204836%3A1797385634%2Fcachorro.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-16T08:07:44.523735+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "6362f8dd35feb2c239df1800f53b380d",
-      "titulo": "Rede atacadista abre 56 vagas temporárias de final de ano em oito lojas no Pará.",
-      "descricao": "Rede atacadista abre 56 vagas temporárias de final de ano em oito lojas no Pará.",
-      "link": "https://www.oliberal.com/economia/rede-atacadista-abre-56-vagas-temporarias-de-final-de-ano-em-oito-lojas-no-para-1.1204837",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1204838%3A1797386140%2FBanco%2520de%2520Imagens%2520Pexels.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-16T08:07:44.368185+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "0058d85b6d23cfddd3dcabbca0bf0145",
-      "titulo": "Previsão do tempo hoje para Santa Maria do Pará (PA): Sol com muitas nuvens e períodos de céu nublado; noite com pancadas de chuva",
-      "descricao": "Previsão do tempo hoje em Santa Maria do Pará g1 A previsão do tempo para esta quarta-feira (16) para Santa Maria do Pará (PA) é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. As máximas são de 34°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previsão do tempo para amanhã em Santa Maria do Pará, quinta (17) Para esta quinta (17), a previsão é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. Veja a previsão do tempo para os próximos dias em Santa Maria do Pará (PA). Previsão do tempo nos próximos 8 dias em Santa Maria do Pará g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
-      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-santa-maria-do-para-pa-sol-com-muitas-nuvens-e-periodos-de-ceu-nublado-noite-com-pancadas-de-chuva.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/RgOmCZKOq3idecWKEKATIfqWWYg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/g/HVnjBARDSpxn5mHsWgBw/previsao-tempo-santa-maria-do-par-2026-12-16-image-today.jpeg",
-      "data": "2026-12-16T04:06:54+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "bfb74315faa3e3df9e0014bf30d851fd",
-      "titulo": "Previsão do tempo hoje para Tucumã (PA): Sol com muitas nuvens e pancadas de chuva à tarde; muitas nuvens à noite, sem chuva",
-      "descricao": "Previsão do tempo hoje em Tucumã g1 A previsão do tempo para esta quarta-feira (16) para Tucumã (PA) é de sol com muitas nuvens e pancadas de chuva à tarde. Muitas nuvens à noite, sem chuva. As máximas são de 33°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, muitas nuvens. Previsão do tempo de hoje Previsão do tempo para amanhã em Tucumã, quinta (17) Para esta quinta (17), a previsão é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. Veja a previsão do tempo para os próximos dias em Tucumã (PA). Previsão do tempo nos próximos 8 dias em Tucumã g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
-      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/16/previsao-do-tempo-hoje-para-tucuma-pa-sol-com-muitas-nuvens-e-pancadas-de-chuva-a-tarde-muitas-nuvens-a-noite-sem-chuva.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/4ydqvK867vR4QJlvF-InZsgnBF4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/k/E/6V16TpSnyKXYL8JYmLiQ/previsao-tempo-tucum-2026-12-16-image-today.jpeg",
-      "data": "2026-12-16T04:06:29+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "a3888526c7ae333dac92b36649fe943f",
-      "titulo": "“Feia é sua opinião”: goleira da Seleção responde a deputada após fala sobre futebol feminino",
-      "descricao": "“O lugar da mulher é onde ela quiser”: atleta rebate crítica ao futebol feminino A goleira Bárbara rebateu a deputada Clarissa Tércio, que disse achar feio ver mulheres jogando futebol, e citou sua trajetória na Seleção Brasileira e a procura por ingressos da Copa de 2027. O post “Feia é sua opinião”: goleira da Seleção responde a deputada após fala sobre futebol feminino apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/bola/feia-e-sua-opiniao-goleira-da-selecao-responde-a-deputada-apos-fala-sobre-futebol-feminino/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-saveclip-app_958182491_18674398435038675_3980538070674179024_n-743305.jpg",
-      "data": "2026-12-16T00:48:17+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "a78c5d23d68e46398599aba61e90d541",
-      "titulo": "Herdeira bilionária da WEG abre espaço de sua boutique em Jaraguá do Sul para festas de fim de ano",
-      "descricao": "Nascida em Joinville, Anne Marie Werninghaus está entre as herdeiras da família responsável por criar a WEG Instalado no Casarão Emmendörfer, imóvel tombado no Centro de Jaraguá do Sul, o espaço da boutique A.marie aceita reservas por telefone O post Herdeira bilionária da WEG abre espaço de sua boutique em Jaraguá do Sul para festas de fim de ano apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/cotidiano/bilionaria-weg-abre-casarao-confraternizacoes-jaragua/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-saveclip-app_809209162_18005798034004829_6345608353159283186_n-743256.jpg",
-      "data": "2026-12-16T00:34:47+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e44ee5267ed52d001df994a8dff6aee6",
-      "titulo": "Prefeitura confirma terceira morte e relato de exposição à fumaça em Santarém",
-      "descricao": "Prefeitura confirma terceira morte e relato de exposição à fumaça em Santarém",
-      "link": "https://www.oliberal.com/para/prefeitura-confirma-terceira-morte-e-relato-de-exposicao-a-fumaca-em-santarem-1.1204616",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1200835%3A1796306965%2FWhatsApp%2520Image%25202026-12-03%2520at%252010.43.12.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-15T17:29:25.503534+00:00",
       "categoria": "PARÁ"
     }
   ]
