@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-19T17:44:30.377826+00:00",
+  "atualizado": "2026-12-19T20:40:50.568985+00:00",
   "noticias": [
+    {
+      "id": "b44e66d3754b2ab73ffc1a0abd39c5f3",
+      "titulo": "Belém tem apenas 82 agentes de trânsito nas ruas; veja o que diz a Segbel",
+      "descricao": "Belém tem apenas 82 agentes de trânsito nas ruas; veja o que diz a Segbel",
+      "link": "https://www.oliberal.com/belem/belem-tem-apenas-82-agentes-de-transito-nas-ruas-veja-o-que-diz-a-segbel-1.1203478",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1203486%3A1797002424%2FWhatsApp%2520Image%25202026-12-11%2520at%252008.33.01.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T20:40:49.739414+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "744ef20da1f4aa7f2f1ca360ac642402",
+      "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+      "descricao": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
+      "link": "https://www.oliberal.com/politica/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio-1.1206026",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.975272%3A1797710976%2F54565867641_64654160e9_k.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T20:40:49.460514+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "5cfd97caa7ef669b9a54993f62dc4a47",
+      "titulo": "Pará registra alta de 105% nos acessos à Starlink em um ano",
+      "descricao": "Pará registra alta de 105% nos acessos à Starlink em um ano",
+      "link": "https://www.oliberal.com/economia/para-registra-alta-de-105-nos-acessos-a-starlink-em-um-ano-1.1205634",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205640%3A1797606205%2FFOTO%2520CAPA.JPG%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T20:40:49.191524+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "be9b1ed23d75fe739b38f8dc435d57e5",
+      "titulo": "Pulseira dos chakras: conheça o significado das sete pedras, o que representam e como usar",
+      "descricao": "Acessório associado à espiritualidade e ao equilíbrio energético reúne pedras de diferentes cores, cada uma relacionada a um dos sete chakras do corpo; veja o significado e os cuidados na hora de usar O post Pulseira dos chakras: conheça o significado das sete pedras, o que representam e como usar apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/pulseira-dos-chakras-conheca-o-significado-das-sete-pedras-o-que-representam-e-como-usar/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/1000467385.jpg",
+      "data": "2026-12-19T20:27:34+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "c8b9c8f1f3ee9f29462f2d9e15aa401c",
+      "titulo": "Saiba qual o bairro, com favela, é o mais rico de Belém e tem renda média de R$ 29 mil",
+      "descricao": "Umarizal aparece entre os dez territórios com maior renda média, registrando R$ 3.140 por mês. Levantamento do Censo 2022 do IBGE aponta os territórios com maior rendimento médio mensal entre as favelas e comunidades urbanas da capital paraense. O post Saiba qual o bairro, com favela, é o mais rico de Belém e tem renda média de R$ 29 mil apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/cotidiano/saiba-qual-o-bairro-com-favela-e-o-mais-rico-de-belem-e-tem-renda-media-de-r-29-mil/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_202403011749047263.jpg",
+      "data": "2026-12-19T20:00:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "43eb856afb834162e68fe1bd57cc462e",
       "titulo": "Haaland brilha, City desbanca a surpresa Hull City e se mantém na cola do líder Arsenal",
@@ -9,46 +59,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-19T17:44:27.292375+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "88405b5de22d70470c69699ba7a43bd9",
-      "titulo": "Arnaldo Dopazo é eleito 'Engenheiro do Ano' pelo Clube de Engenharia do Pará",
-      "descricao": "Arnaldo Dopazo é eleito 'Engenheiro do Ano' pelo Clube de Engenharia do Pará",
-      "link": "https://www.oliberal.com/belem/arnaldo-dopazo-e-eleito-engenheiro-do-ano-pelo-clube-de-engenharia-do-para-1.1205980",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205981%3A1797700633%2FWhatsApp%2520Image%25202026-12-19%2520at%252014.15.15.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T17:44:27.109796+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "30d10f2f75fa3f02f7fc21baa518b4a8",
-      "titulo": "Santarém tem mais de mil atendimentos por intoxicação causada pela fumaça",
-      "descricao": "Santarém tem mais de mil atendimentos por intoxicação causada pela fumaça",
-      "link": "https://www.oliberal.com/para/santarem-tem-mais-de-mil-atendimentospor-intoxicacao-causada-pela-fumaca-1.1205983",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205984%3A1797701076%2FSantar%C3%A9m%2520tem%2520mais%2520de%2520mil%2520atendimentos%C2%A0por%2520intoxica%C3%A7%C3%A3o%2520causada%2520pela%2520fuma%C3%A7a.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T17:44:26.787397+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "9fdc16582999ad4d0ba8e3e666b14e79",
-      "titulo": "Andressa Urach quer largar conteúdo adulto para fundar a própria igreja",
-      "descricao": "Em entrevista, influenciadora diz querer um espaço religioso diferente e segue em disputa de cerca de R$ 2 milhões com a Igreja Universal O post Andressa Urach quer largar conteúdo adulto para fundar a própria igreja apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/andressa-urach-igreja-propria-conteudo-adulto/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_andressa1.jpg",
-      "data": "2026-12-19T17:25:21+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "f5dd8f5d45f120a5f3a77bf7f0b001db",
-      "titulo": "HYROX: o “crossfit de rico” que mistura corrida e musculação e virou febre no mundo fitness",
-      "descricao": "A modalidade ganhou espaço internacional por apresentar um formato previsível, no qual todos enfrentam a mesma sequência de atividades. Criado na Alemanha em 2017, o HYROX une corrida e exercícios funcionais em provas padronizadas e abertas a diferentes níveis físicos. O post HYROX: o “crossfit de rico” que mistura corrida e musculação e virou febre no mundo fitness apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/bola/hyrox-o-crossfit-de-rico-que-mistura-corrida-e-musculacao-e-virou-febre-no-mundo-fitness/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_7118.jpeg",
-      "data": "2026-12-19T17:22:52+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -69,16 +79,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/hmT7rc6wUbMn6fyUZUOezrH_D4Y=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/c/6/96RjJpQBKy7HUpIGjGog/edicao-imagens-g1-65-.jpg",
       "data": "2026-12-19T15:15:15+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "adfd81ff0d0d2693d5ba54cef3d05453",
-      "titulo": "Ministério do Trabalho e PF fiscalizam BYD após denúncias de trabalhadores",
-      "descricao": "Ministério do Trabalho e PF fiscalizam BYD após denúncias de trabalhadores",
-      "link": "https://www.oliberal.com/brasil/ministerio-do-trabalho-e-pf-fiscalizam-byd-apos-denuncias-de-trabalhadores-1.1205919",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205924%3A1797684542%2Fbyd.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T13:25:57.449182+00:00",
       "categoria": "PARÁ"
     }
   ]
