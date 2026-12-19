@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-18T22:56:11.620697+00:00",
+  "atualizado": "2026-12-19T01:48:42.776066+00:00",
   "noticias": [
+    {
+      "id": "9a421e71c1a788cf73afe27d00145362",
+      "titulo": "Lula: Emendas podem ser a nossa primeira briga no novo mandato",
+      "descricao": "Lula: Emendas podem ser a nossa primeira briga no novo mandato",
+      "link": "https://www.oliberal.com/politica/lula-emendas-podem-ser-a-nossa-primeira-briga-no-novo-mandato-1.1205890",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T01:48:40.361092+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "18b9f04d68fe229a55c8a821b25e1d01",
+      "titulo": "Carla Zambelli relata visita de Michelle Bolsonaro na Itália: 'Nem tudo deve ser revelado'",
+      "descricao": "Carla Zambelli relata visita de Michelle Bolsonaro na Itália: 'Nem tudo deve ser revelado'",
+      "link": "https://www.oliberal.com/politica/carla-zambelli-relata-visita-de-michelle-bolsonaro-na-italia-nem-tudo-deve-ser-revelado-1.1205891",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T01:48:40.143953+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "56011f220ddbcfb2b4631f523c3e1785",
+      "titulo": "Trump promete encontro no próximo ano com Kim Jong Un e ameaça retirar tropas da Coreia do Sul",
+      "descricao": "Trump promete encontro no próximo ano com Kim Jong Un e ameaça retirar tropas da Coreia do Sul",
+      "link": "https://www.oliberal.com/mundo/trump-promete-encontro-no-proximo-ano-com-kim-jong-un-e-ameaca-retirar-tropas-da-coreia-do-sul-1.1205892",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T01:48:39.925760+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "9b8e0408ee08b4a814ef6c882647d14b",
+      "titulo": "Adriana Bombom volta a dividir show com Xuxa no Maracanã; confira",
+      "descricao": "Adriana Bombom deve reencontrar Xuxa Meneghel no palco neste domingo. Foto: Reprodução Dançarina deve reviver a abertura do Planeta Xuxa no show ‘O Último Voo da Nave’, que também terá ex-paquitas e Sasha. O post Adriana Bombom volta a dividir show com Xuxa no Maracanã; confira apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/entretenimento/tdb/adriana-bombom-volta-a-dividir-show-com-xuxa-no-maracana-confira/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_imagem-principal-xuxa-bombom-paquitas-sasha-show-maracana-montagem-1797460876074.jpg",
+      "data": "2026-12-19T01:18:01+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "68898a09b0e1a56a5c56521b2b9e685f",
+      "titulo": "Caixa antecipa os sorteios das Loterias deste domingo (20): veja o que mudou",
+      "descricao": "Caixa antecipa os sorteios das Loterias deste domingo (20). Foto: Reprodução Os sorteios das Loterias da Caixa que normalmente acontecem na manhã dos domingos terão os horários e dia alterados excepcionalmente. O post Caixa antecipa os sorteios das Loterias deste domingo (20): veja o que mudou apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/loterias/caixa-antecipa-os-sorteios-das-loterias-deste-domingo-20-veja-o-que-mudou/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_loterias-caixa-3085614-article.jpg",
+      "data": "2026-12-19T00:55:23+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "bef2a4086e72b627d1691821e4ca4421",
       "titulo": "Jack Black considera aposentadoria de Hollywood após sequência de 'Minecraft'",
@@ -12,32 +62,12 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "1d167fd00b76e964537ebb09cfdb56fb",
-      "titulo": "São Paulo vive crise na defesa e mira campeão da Série B para reforçar elenco",
-      "descricao": "São Paulo vive crise na defesa e mira campeão da Série B para reforçar elenco",
-      "link": "https://www.oliberal.com/esportes/sao-paulo-vive-crise-na-defesa-e-mira-campeao-da-serie-b-para-reforcar-elenco-1.1205856",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-18T22:56:10.006440+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "25b4a3021cc27044773740c8b0156569",
-      "titulo": "EUA realizam planejamento militar de alto nível para possível operação em Cuba, diz TV",
-      "descricao": "EUA realizam planejamento militar de alto nível para possível operação em Cuba, diz TV",
-      "link": "https://www.oliberal.com/mundo/eua-realizam-planejamento-militar-de-alto-nivel-para-possivel-operacao-em-cuba-diz-tv-1.1205860",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-18T22:56:09.609872+00:00",
-      "categoria": "PARÁ"
-    },
-    {
       "id": "1f0c77249c6872151da9a7754850e747",
       "titulo": "Funcionários do BRT Metropolitano paralisam atividades por falta de pagamento do 13º salário na Grande Belém",
-      "descricao": "Ônibus do BRT Metropolitano na garagem Reprodução / Redes sociais Funcionários do BRT Metropolitano suspenderam as atividades na tarde desta sexta-feira (18), na Grande Belém, após serem informados de que não receberiam o pagamento do décimo terceiro salário previsto para esta data. O sistema de transporte é operado pela concessionária BRT Amazônia e atende moradores de sete municípios paraenses: Belém, Ananindeua, Marituba, Benevides, Santa Bárbara, Santa Izabel e Castanhal. Em nota, a Agência de Regulação e Controle de Serviços Públicos do Estado do Pará (Arcon) informou que não há pendências financeiras por parte do Governo do Estado e que solicitou esclarecimentos à concessionária sobre as providências para a retomada imediata do serviço. Histórico de paralisações O BRT Metropolitano já havia registrado uma paralisação no dia 9 de dezembro. Na ocasião, o Governo do Pará acionou a Justiça para garantir a retomada do transporte. Uma decisão liminar da 1ª Vara da Fazenda de Belém determinou que a concessionária normalizasse a circulação da frota e as viagens programadas em até duas horas após a intimação. A decisão estabeleceu multa de R$ 50 mil por hora em caso de descumprimento da determinação ou de novas interrupções, suspensões ou reduções do serviço. Na ocasião, a Arcon também notificou a concessionária e classificou a interrupção do transporte como infração gravíssima, passível de multas e outras penalidades. Pelas normas da agência reguladora, em caso de paralisação, a concessionária deve comunicar a ocorrência à Arcon em até uma hora, informar os passageiros pelos canais oficiais e buscar restabelecer o serviço em até duas horas. A operação foi normalizada no dia 10 de dezembro, conforme informado pela Arcon à época. O que diz a concessionária Durante a paralisação anterior, a BRT Amazônia atribuiu a interrupção do serviço à falta de insumos essenciais para a operação dos ônibus. Em nota divulgada no dia 9 de dezembro, a empresa alegou desequilíbrio econômico-financeiro do contrato e afirmou que a demanda de passageiros ficou abaixo da previsão estabelecida para o primeiro ano de funcionamento do sistema. O BRT Metropolitano Inaugurado em 31 de outubro de 2025, o BRT Metropolitano reúne linhas troncais e alimentadoras, com integração entre os ônibus. Segundo balanço divulgado pelo Governo do Pará em outubro de 2026, a estrutura do sistema conta com: - 265 ônibus; - 13 estações; - 12 passarelas; - Quatro passagens inferiores; - Dois terminais de integração, em Ananindeua e Marituba. ✅ Receba as notícias do g1 Pará direto no WhatsApp Agora no g1 VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
+      "descricao": "Funcionários do BRT Metropolitano paralisam atividades por falta de pagamento Funcionários do BRT Metropolitano suspenderam as atividades na tarde desta sexta-feira (18), na Grande Belém, após serem informados de que não receberiam o pagamento do décimo terceiro salário previsto para esta data. O sistema de transporte é operado pela concessionária BRT Amazônia e atende moradores de sete municípios paraenses: Belém, Ananindeua, Marituba, Benevides, Santa Bárbara, Santa Izabel e Castanhal. Em nota, a Agência de Regulação e Controle de Serviços Públicos do Estado do Pará (Arcon) informou que não há pendências financeiras por parte do Governo do Estado e que solicitou esclarecimentos à concessionária sobre as providências para a retomada imediata do serviço. Histórico de paralisações O BRT Metropolitano já havia registrado uma paralisação no dia 9 de dezembro. Na ocasião, o Governo do Pará acionou a Justiça para garantir a retomada do transporte. Uma decisão liminar da 1ª Vara da Fazenda de Belém determinou que a concessionária normalizasse a circulação da frota e as viagens programadas em até duas horas após a intimação. A decisão estabeleceu multa de R$ 50 mil por hora em caso de descumprimento da determinação ou de novas interrupções, suspensões ou reduções do serviço. Na ocasião, a Arcon também notificou a concessionária e classificou a interrupção do transporte como infração gravíssima, passível de multas e outras penalidades. Pelas normas da agência reguladora, em caso de paralisação, a concessionária deve comunicar a ocorrência à Arcon em até uma hora, informar os passageiros pelos canais oficiais e buscar restabelecer o serviço em até duas horas. A operação foi normalizada no dia 10 de dezembro, conforme informado pela Arcon à época. O que diz a concessionária Durante a paralisação anterior, a BRT Amazônia atribuiu a interrupção do serviço à falta de insumos essenciais para a operação dos ônibus. Em nota divulgada no dia 9 de dezembro, a empresa alegou desequilíbrio econômico-financeiro do contrato e afirmou que a demanda de passageiros ficou abaixo da previsão estabelecida para o primeiro ano de funcionamento do sistema. O BRT Metropolitano Inaugurado em 31 de outubro de 2025, o BRT Metropolitano reúne linhas troncais e alimentadoras, com integração entre os ônibus. Segundo balanço divulgado pelo Governo do Pará em outubro de 2026, a estrutura do sistema conta com: - 265 ônibus; - 13 estações; - 12 passarelas; - Quatro passagens inferiores; - Dois terminais de integração, em Ananindeua e Marituba. ✅ Receba as notícias do g1 Pará direto no WhatsApp Agora no g1 VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
       "link": "https://g1.globo.com/pa/para/noticia/2026/12/18/funcionarios-do-brt-metropolitano-paralisam-atividades-por-falta-de-pagamento-do-13o-salario-na-grande-belem.ghtml",
       "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/2x2gDnM6fLSWMcCX5rPlUOSqwJE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/x/DOLcR6Tzyb67Yj1aXeLA/whatsapp-image-2026-12-09-at-08.32.02.jpeg",
+      "imagem": "https://s2-g1.glbimg.com/Fw1fLPJcsBS6sgUN9f4_1NrnGeU=/1280x0/filters:format(jpeg)/https://thumbor.globoi.com/unsafe/fit-in/1280x720/s04.video.glbimg.com/deo/vi/27/74/15347427",
       "data": "2026-12-18T22:37:52+00:00",
       "categoria": "PARÁ"
     },
@@ -49,36 +79,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/Ojmy2C64YW7zTiMTE-BvZeRHCok=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/z/v/WOAuFQQDiel9oVZcaPoA/supermercado.jpeg",
       "data": "2026-12-18T22:25:06+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "46032d5da8cd95c10bbe1f34d9b78d6d",
-      "titulo": "Cartas escritas por outras mãos transformam histórias de afeto em memórias de Natal",
-      "descricao": "Campanha de Natal \"Presente pra sempre\" convida Consultoras de Beleza a escrever cartas à mão por pessoas que nunca puderam redigir uma, resgatando o afeto na comunicação. O post Cartas escritas por outras mãos transformam histórias de afeto em memórias de Natal apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/voce/cartas-escritas-por-outras-maos-transformam-historias-de-afeto-em-memorias-de-natal/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_WhatsApp_Image_2026-12-18_at_19_14_22.jpg",
-      "data": "2026-12-18T22:17:54+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "043febad1e7f8a7f0aa878edf096f0fe",
-      "titulo": "Uber cobra valores extras por Pix? MPPA exige explicações e medidas no Pará",
-      "descricao": "MPPA recomenda à Uber comprovação de medidas contra cobranças extras em Marabá O Ministério Público do Pará cobrou da Uber comprovação de medidas contra cobranças extras em Marabá, incluindo por Pix, e deu 30 dias para resposta. O post Uber cobra valores extras por Pix? MPPA exige explicações e medidas no Pará apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/para/uber-cobra-valores-extras-por-pix-mppa-exige-explicacoes-e-medidas-no-para/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/09/uberrobotaxi7.webp",
-      "data": "2026-12-18T22:04:11+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "1e138cbb807e3a2d82a9cb0116066d46",
-      "titulo": "IPVA 2027: veja como conseguir descontos de até 15% para motoristas no Pará",
-      "descricao": "IPVA 2027: veja como conseguir descontos de até 15% para motoristas no Pará",
-      "link": "https://www.oliberal.com/economia/ipva-2027-veja-como-conseguir-descontos-de-ate-15-para-motoristas-no-para-1.1205750",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.898932%3A1797619593%2Fipva%25202025%2520carros%2520par%C3%A1.PNG%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-18T19:06:28.953163+00:00",
       "categoria": "PARÁ"
     }
   ]
