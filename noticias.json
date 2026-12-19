@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-19T20:40:50.568985+00:00",
+  "atualizado": "2026-12-19T23:37:57.636796+00:00",
   "noticias": [
+    {
+      "id": "cc5c2d0d3e954abc7dd87b239cf86317",
+      "titulo": "Raphinha marca 2 gols-relâmpago sobre a Real Sociedad na última vitória do Barcelona em 2026",
+      "descricao": "Raphinha marca 2 gols-relâmpago sobre a Real Sociedad na última vitória do Barcelona em 2026",
+      "link": "https://www.oliberal.com/esportes/raphinha-marca-2-gols-relampago-sobre-a-real-sociedad-na-ultima-vitoria-do-barcelona-em-2026-1.1206041",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T23:37:55.774631+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "61380629fb8e09a164a1913780bc0c8f",
+      "titulo": "CBF divulga tabela completa do Brasileirão 2027; Palmeiras e São Paulo jogam 1ª rodada em casa",
+      "descricao": "CBF divulga tabela completa do Brasileirão 2027; Palmeiras e São Paulo jogam 1ª rodada em casa",
+      "link": "https://www.oliberal.com/esportes/cbf-divulga-tabela-completa-do-brasileirao-2027-palmeiras-e-sao-paulo-jogam-1-rodada-em-casa-1.1206042",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T23:37:55.435800+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "aada996b86b86a8fa0ce3f4e3ff7e0f6",
+      "titulo": "Carlos Alberto desabafa em carta aberta sobre fim da Praça e diz que faltou diálogo",
+      "descricao": "Carlos Alberto desabafa em carta aberta sobre fim da Praça e diz que faltou diálogo",
+      "link": "https://www.oliberal.com/cultura/carlos-alberto-desabafa-em-carta-aberta-sobre-fim-da-praca-e-diz-que-faltou-dialogo-1.1206044",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-19T23:37:55.205968+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "f95f8017a61948d40206785c63ea81ae",
+      "titulo": "Wi-Fi Brasil leva internet gratuita a 2.845 municípios e beneficia comunidades indígenas e ribeirinhas do Pará",
+      "descricao": "O programa Wi-Fi Brasil utiliza tecnologia via satélite para levar internet gratuita a escolas, comunidades indígenas, quilombolas e ribeirinhas em regiões de difícil acesso. Programa federal Wi-Fi Brasil alcançou 2.845 municípios e beneficia comunidades indígenas, ribeirinhas e escolas do Pará com internet gratuita. O post Wi-Fi Brasil leva internet gratuita a 2.845 municípios e beneficia comunidades indígenas e ribeirinhas do Pará apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/wi-fi-brasil-internet-2845-municipios-amplia-saude/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Conexao-Amazonica-a-Beira-do-Rio.png",
+      "data": "2026-12-19T23:22:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "251df5d4c8ab807b2ceb9577f1a5fe81",
+      "titulo": "Frigorífico 3 Irmãos encerra atividades em Braço do Norte às vésperas dos 30 anos",
+      "descricao": "reprodução/@frigo3irmaos, restaurada por IA Empresa familiar fundada em 1997 cita dificuldades econômicas, Reforma Tributária e redução da jornada de trabalho entre os motivos do fechamento. O post Frigorífico 3 Irmãos encerra atividades em Braço do Norte às vésperas dos 30 anos apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/brasil/frigorifico-3-irmaos-encerra-atividades-braco-do-norte-sc/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_frigori.jpg",
+      "data": "2026-12-19T23:00:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "b44e66d3754b2ab73ffc1a0abd39c5f3",
       "titulo": "Belém tem apenas 82 agentes de trânsito nas ruas; veja o que diz a Segbel",
@@ -9,56 +59,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1203486%3A1797002424%2FWhatsApp%2520Image%25202026-12-11%2520at%252008.33.01.jpeg%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-19T20:40:49.739414+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "744ef20da1f4aa7f2f1ca360ac642402",
-      "titulo": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-      "descricao": "Moraes revoga prisão de ex-chefe da Polícia Civil do Rio",
-      "link": "https://www.oliberal.com/politica/moraes-revoga-prisao-de-ex-chefe-da-policia-civil-do-rio-1.1206026",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.975272%3A1797710976%2F54565867641_64654160e9_k.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T20:40:49.460514+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "5cfd97caa7ef669b9a54993f62dc4a47",
-      "titulo": "Pará registra alta de 105% nos acessos à Starlink em um ano",
-      "descricao": "Pará registra alta de 105% nos acessos à Starlink em um ano",
-      "link": "https://www.oliberal.com/economia/para-registra-alta-de-105-nos-acessos-a-starlink-em-um-ano-1.1205634",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1205640%3A1797606205%2FFOTO%2520CAPA.JPG%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T20:40:49.191524+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "be9b1ed23d75fe739b38f8dc435d57e5",
-      "titulo": "Pulseira dos chakras: conheça o significado das sete pedras, o que representam e como usar",
-      "descricao": "Acessório associado à espiritualidade e ao equilíbrio energético reúne pedras de diferentes cores, cada uma relacionada a um dos sete chakras do corpo; veja o significado e os cuidados na hora de usar O post Pulseira dos chakras: conheça o significado das sete pedras, o que representam e como usar apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/pulseira-dos-chakras-conheca-o-significado-das-sete-pedras-o-que-representam-e-como-usar/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/1000467385.jpg",
-      "data": "2026-12-19T20:27:34+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "c8b9c8f1f3ee9f29462f2d9e15aa401c",
-      "titulo": "Saiba qual o bairro, com favela, é o mais rico de Belém e tem renda média de R$ 29 mil",
-      "descricao": "Umarizal aparece entre os dez territórios com maior renda média, registrando R$ 3.140 por mês. Levantamento do Censo 2022 do IBGE aponta os territórios com maior rendimento médio mensal entre as favelas e comunidades urbanas da capital paraense. O post Saiba qual o bairro, com favela, é o mais rico de Belém e tem renda média de R$ 29 mil apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/cotidiano/saiba-qual-o-bairro-com-favela-e-o-mais-rico-de-belem-e-tem-renda-media-de-r-29-mil/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_202403011749047263.jpg",
-      "data": "2026-12-19T20:00:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "43eb856afb834162e68fe1bd57cc462e",
-      "titulo": "Haaland brilha, City desbanca a surpresa Hull City e se mantém na cola do líder Arsenal",
-      "descricao": "Haaland brilha, City desbanca a surpresa Hull City e se mantém na cola do líder Arsenal",
-      "link": "https://www.oliberal.com/esportes/haaland-brilha-city-desbanca-a-surpresa-hull-city-e-se-mantem-na-cola-do-lider-arsenal-1.1205977",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-19T17:44:27.292375+00:00",
       "categoria": "PARÁ"
     },
     {
