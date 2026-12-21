@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-20T22:08:39.835146+00:00",
+  "atualizado": "2026-12-21T01:24:09.588714+00:00",
   "noticias": [
+    {
+      "id": "cdcb74f661e97f806b27543608cbfcfa",
+      "titulo": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
+      "descricao": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
+      "link": "https://www.oliberal.com/policia/jovem-e-assassinado-a-tiros-enquanto-pedalava-em-itupiranga-1.1206144",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206146%3A1797809945%2Fjovem%2520morto%2520em%2520itupiranga.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-21T01:24:08.359360+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "cbc375cfe11dbcd67966839ad6431d3d",
+      "titulo": "Problema em sistema anti-incêndio alaga shopping da Doca de Souza Franco",
+      "descricao": "Problema em sistema anti-incêndio alaga shopping da Doca de Souza Franco",
+      "link": "https://www.oliberal.com/belem/problema-em-sistema-anti-incendio-alaga-shopping-da-doca-de-souza-franco-1.1206147",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206148%3A1797811548%2Fshopping%2520alagado.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-21T01:24:07.975846+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "60da4221d38cb1eea22c26d66d5be45c",
+      "titulo": "Amadeu Brutus vence o 'The Voice Brasil 2026'",
+      "descricao": "Amadeu Brutus vence o 'The Voice Brasil 2026'",
+      "link": "https://www.oliberal.com/cultura/amadeu-brutus-vence-o-the-voice-brasil-2026-1.1206149",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-21T01:24:07.686029+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "9f375d79e7374606c76e4934d38f7520",
+      "titulo": "“Nada é mais importante que a saúde”: Manu Bahtidão fala após acidente",
+      "descricao": "Manu Bahtidão sofre acidente durante show e volta ao palco após socorro A cantora paraense Manu Bahtidão sofreu um acidente durante show em Nova Olinda do Norte, no Amazonas, voltou ao palco e tranquilizou os fãs nas redes sociais. O post “Nada é mais importante que a saúde”: Manu Bahtidão fala após acidente apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/entretenimento/tdb/nada-e-mais-importante-que-a-saude-manu-bahtidao-fala-apos-acidente/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_SaveClip_App_958154742_3626660057508874_7348015780820940267_n.jpg",
+      "data": "2026-12-21T01:06:42+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "2182263f456262ab89918a5a0f4eb2bb",
+      "titulo": "Gaby Amarantos e Fafá de Belém estão em lista de shows da posse de Lula",
+      "descricao": "Posse de Lula terá 77 artistas em festival; veja a lista completa Seu Jorge, Pabllo Vittar, Ney Matogrosso e outros nomes foram confirmados no Festival do Brasil, que integra as celebrações da posse de Lula, em 5 de janeiro de 2027. O post Gaby Amarantos e Fafá de Belém estão em lista de shows da posse de Lula apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/brasil/gaby-amarantos-e-fafa-de-belem-estao-em-lista-de-shows-da-posse-de-lula/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://diariodopara.com.br/wp-content/uploads/2025/12/imagem_otimizada-2025-12-23T175458.098.jpg",
+      "data": "2026-12-21T00:57:57+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "c3e7982aa8f425a18fa4f9024dc88db2",
       "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
@@ -12,36 +62,6 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "f91830402b73995a995b511b1a47cd36",
-      "titulo": "Mbappé marca 2 na vitória do Real, que continua na perseguição ao Barcelona em LaLiga",
-      "descricao": "Mbappé marca 2 na vitória do Real, que continua na perseguição ao Barcelona em LaLiga",
-      "link": "https://www.oliberal.com/esportes/mbappe-marca-2-na-vitoria-do-real-que-continua-na-perseguicao-ao-barcelona-em-laliga-1.1206137",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-20T22:08:38.164398+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "3c57707cbe77336640085abbf3022515",
-      "titulo": "Manu Bahtidão sofre queimaduras após acidente com fogos em show",
-      "descricao": "Manu Bahtidão sofre queimaduras após acidente com fogos em show",
-      "link": "https://www.oliberal.com/cultura/manu-bahtidao-sofre-queimaduras-apos-acidente-com-fogos-em-show-1.1206138",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-20T22:08:37.901597+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "971e1618907748a5d8fe20b5a93a4a67",
-      "titulo": "Paolla Oliveira, Bella Campos e Emílio Dantas vivem triângulo amoroso em novo suspense da Netflix",
-      "descricao": "- Paolla Oliveira, Bella Campos e Emílio Dantas vivem triângulo amoroso em novo suspense da Netflix Suspense sensual baseado no best-seller de Raphael Montes, A Estranha na Cama reúne Paolla Oliveira, Emílio Dantas e Bella Campos e estreia na Netflix em 20 de janeiro de 2027. O post Paolla Oliveira, Bella Campos e Emílio Dantas vivem triângulo amoroso em novo suspense da Netflix apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/paolla-oliveira-bella-campos-e-emilio-dantas-vivem-triangulo-amoroso-em-novo-suspense-da-netflix/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_AAAAQSx-THbiC0drT08yycV4oNA7clHahFb6IstcVpG9p7a-1hEkw4sKNEnSt1mLAEhRZC2j0MfSBjJIr0fmw5hCChLOYpScyE_V4KIylusaE0KlaFlQY0fs.jpg",
-      "data": "2026-12-20T22:00:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
       "id": "2808c8ea6f350457b626b964ed96ebc8",
       "titulo": "Daniel Santos anuncia Katiane Cunha para secretaria de Articulação da Cidadania",
       "descricao": "Katiane Cunha é anunciada para comandar a Secretaria de Articulação da Cidadania do Pará. Reprodução/Redes sociais O governador eleito do Pará, Dr. Daniel Santos (Podemos), anunciou neste domingo (20) que Katiane Cunha vai comandar a Secretaria de Articulação da Cidadania do Pará (Seac). Katiane é pedagoga, formada em 2010. Em Ipixuna do Pará, foi secretária municipal de Assistência Social e prefeita. ✅ Clique e siga o canal do g1 PA no WhatsApp Na véspera, neste sábado (19), o governador eleito havia anunciado o nome de Ivelane Catarini para comandar a Companhia de Desenvolvimento Econômico do Estado do Pará (Codec). Secretariado anunciado Com a indicação de Katiane Cunha, já são 11 nomes anunciados. Veja a lista: Célia Carvalho: Secretaria de Economia do Pará Thiago Matos: Secretaria de Estado de Administração (Sead) Tatiane Alves: Controladoria-Geral do Estado do Pará Tatyane Amaral: Departamento de Trânsito do Pará (Detran Pará) Zequinha Marinho: Secretaria de Estado de Desenvolvimento Econômico, Mineração e Energia (Sedeme) Professora Leila Freire: Secretaria de Estado de Educação (Seduc) Inara Soares: Secretaria de Comunicação do Pará João Gouveia: Procuradoria-Geral do Estado do Pará (PGE) Sandro Queiroz: Casa Militar do Governo do Pará Ivelane Catarini: Companhia de Desenvolvimento Econômico do Estado do Pará (Codec) Katiane Cunha: Secretaria de Articulação da Cidadania do Pará (Seac) Governador e vice eleitos do Pará, Daniel Santos e Elayne D'Almeida, são diplomados VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
@@ -49,26 +69,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/gTzvKCDU1cvL8f5uT6zgruZx-KM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/z/72gkjIQrePNBSeo1LAbA/snapgram.io-peiil82vf516.jpg",
       "data": "2026-12-20T21:56:34+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e52ad91fdbcef4a1e6390418f06cb82b",
-      "titulo": "Polícia Civil prende duas pessoas em operação contra furto de búfalos no Marajó",
-      "descricao": "ação Ferra Viciada mobilizou policiais civis e militares no combate à criminalidade na zona rural de Santa Cruz do Arari. Operação Ferra Viciada prendeu duas pessoas em Santa Cruz do Arari, no Marajó, por furto de mais de 30 búfalos, e apreendeu munições nas buscas. O post Polícia Civil prende duas pessoas em operação contra furto de búfalos no Marajó apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/policia/policia-civil-prende-duas-pessoas-em-operacao-contra-furto-de-bufalos-no-marajo/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Policiais-bufalos-e-campo-marajoara.png",
-      "data": "2026-12-20T21:53:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "1d604214a2520f5cacdc26ff7f464154",
-      "titulo": "Cristiano Ronaldo tem gol anulado, mas leva Al-Nassr à final da Supercopa Saudita",
-      "descricao": "Cristiano Ronaldo tem gol anulado, mas leva Al-Nassr à final da Supercopa Saudita",
-      "link": "https://www.oliberal.com/esportes/cristiano-ronaldo-tem-gol-anulado-mas-leva-al-nassr-a-final-da-supercopa-saudita-1.1206108",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-20T18:59:01.785677+00:00",
       "categoria": "PARÁ"
     },
     {
