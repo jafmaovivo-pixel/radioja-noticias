@@ -1,16 +1,6 @@
 {
-  "atualizado": "2026-12-21T01:24:09.588714+00:00",
+  "atualizado": "2026-12-21T07:29:23.915615+00:00",
   "noticias": [
-    {
-      "id": "cdcb74f661e97f806b27543608cbfcfa",
-      "titulo": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
-      "descricao": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
-      "link": "https://www.oliberal.com/policia/jovem-e-assassinado-a-tiros-enquanto-pedalava-em-itupiranga-1.1206144",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206146%3A1797809945%2Fjovem%2520morto%2520em%2520itupiranga.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-21T01:24:08.359360+00:00",
-      "categoria": "PARÁ"
-    },
     {
       "id": "cbc375cfe11dbcd67966839ad6431d3d",
       "titulo": "Problema em sistema anti-incêndio alaga shopping da Doca de Souza Franco",
@@ -18,7 +8,7 @@
       "link": "https://www.oliberal.com/belem/problema-em-sistema-anti-incendio-alaga-shopping-da-doca-de-souza-franco-1.1206147",
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206148%3A1797811548%2Fshopping%2520alagado.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-21T01:24:07.975846+00:00",
+      "data": "2026-12-21T07:29:22.885667+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -28,57 +18,67 @@
       "link": "https://www.oliberal.com/cultura/amadeu-brutus-vence-o-the-voice-brasil-2026-1.1206149",
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-21T01:24:07.686029+00:00",
+      "data": "2026-12-21T07:29:22.885560+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "9f375d79e7374606c76e4934d38f7520",
-      "titulo": "“Nada é mais importante que a saúde”: Manu Bahtidão fala após acidente",
-      "descricao": "Manu Bahtidão sofre acidente durante show e volta ao palco após socorro A cantora paraense Manu Bahtidão sofreu um acidente durante show em Nova Olinda do Norte, no Amazonas, voltou ao palco e tranquilizou os fãs nas redes sociais. O post “Nada é mais importante que a saúde”: Manu Bahtidão fala após acidente apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/tdb/nada-e-mais-importante-que-a-saude-manu-bahtidao-fala-apos-acidente/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_SaveClip_App_958154742_3626660057508874_7348015780820940267_n.jpg",
-      "data": "2026-12-21T01:06:42+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "2182263f456262ab89918a5a0f4eb2bb",
-      "titulo": "Gaby Amarantos e Fafá de Belém estão em lista de shows da posse de Lula",
-      "descricao": "Posse de Lula terá 77 artistas em festival; veja a lista completa Seu Jorge, Pabllo Vittar, Ney Matogrosso e outros nomes foram confirmados no Festival do Brasil, que integra as celebrações da posse de Lula, em 5 de janeiro de 2027. O post Gaby Amarantos e Fafá de Belém estão em lista de shows da posse de Lula apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/brasil/gaby-amarantos-e-fafa-de-belem-estao-em-lista-de-shows-da-posse-de-lula/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://diariodopara.com.br/wp-content/uploads/2025/12/imagem_otimizada-2025-12-23T175458.098.jpg",
-      "data": "2026-12-21T00:57:57+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "c3e7982aa8f425a18fa4f9024dc88db2",
-      "titulo": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-      "descricao": "STF prepara julgamento que coloca em discussão o poder do Congresso sobre o Orçamento",
-      "link": "https://www.oliberal.com/politica/stf-prepara-julgamento-que-coloca-em-discussao-o-poder-do-congresso-sobre-o-orcamento-1.1206135",
+      "id": "7db79d92ebf5cd7f9b7fe4f41f5c9c69",
+      "titulo": "Pará perde João Felício Abrahão, visionário do turismo em Salinópolis",
+      "descricao": "Pará perde João Felício Abrahão, visionário do turismo em Salinópolis",
+      "link": "https://www.oliberal.com/para/para-perde-joao-felicio-abrahao-visionario-do-turismo-em-salinopolis-1.1206151",
       "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-20T22:08:38.442802+00:00",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206152%3A1797817331%2Fempres%C3%A1rio%2520de%2520salin%C3%B3polis.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-21T07:29:22.885422+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "2808c8ea6f350457b626b964ed96ebc8",
-      "titulo": "Daniel Santos anuncia Katiane Cunha para secretaria de Articulação da Cidadania",
-      "descricao": "Katiane Cunha é anunciada para comandar a Secretaria de Articulação da Cidadania do Pará. Reprodução/Redes sociais O governador eleito do Pará, Dr. Daniel Santos (Podemos), anunciou neste domingo (20) que Katiane Cunha vai comandar a Secretaria de Articulação da Cidadania do Pará (Seac). Katiane é pedagoga, formada em 2010. Em Ipixuna do Pará, foi secretária municipal de Assistência Social e prefeita. ✅ Clique e siga o canal do g1 PA no WhatsApp Na véspera, neste sábado (19), o governador eleito havia anunciado o nome de Ivelane Catarini para comandar a Companhia de Desenvolvimento Econômico do Estado do Pará (Codec). Secretariado anunciado Com a indicação de Katiane Cunha, já são 11 nomes anunciados. Veja a lista: Célia Carvalho: Secretaria de Economia do Pará Thiago Matos: Secretaria de Estado de Administração (Sead) Tatiane Alves: Controladoria-Geral do Estado do Pará Tatyane Amaral: Departamento de Trânsito do Pará (Detran Pará) Zequinha Marinho: Secretaria de Estado de Desenvolvimento Econômico, Mineração e Energia (Sedeme) Professora Leila Freire: Secretaria de Estado de Educação (Seduc) Inara Soares: Secretaria de Comunicação do Pará João Gouveia: Procuradoria-Geral do Estado do Pará (PGE) Sandro Queiroz: Casa Militar do Governo do Pará Ivelane Catarini: Companhia de Desenvolvimento Econômico do Estado do Pará (Codec) Katiane Cunha: Secretaria de Articulação da Cidadania do Pará (Seac) Governador e vice eleitos do Pará, Daniel Santos e Elayne D'Almeida, são diplomados VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/20/daniel-santos-anuncia-katiane-cunha-para-secretaria-de-articulacao-da-cidadania.ghtml",
+      "id": "d3193f8ab9074460d835b75bd60cd195",
+      "titulo": "Previsão do tempo hoje para Senador José Porfírio (PA): Sol o dia todo, com muitas nuvens de manhã; à noite, pancadas de chuva",
+      "descricao": "Previsão do tempo hoje em Senador José Porfírio g1 A previsão do tempo para esta segunda-feira (21) para Senador José Porfírio (PA) é de sol o dia todo, com muitas nuvens de manhã. À noite, pancadas de chuva. As máximas são de 34°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com algumas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previsão do tempo para amanhã em Senador José Porfírio, terça (22) Para esta terça (22), a previsão é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. Veja a previsão do tempo para os próximos dias em Senador José Porfírio (PA). Previsão do tempo nos próximos 8 dias em Senador José Porfírio g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-senador-jose-porfirio-pa-sol-o-dia-todo-com-muitas-nuvens-de-manha-a-noite-pancadas-de-chuva.ghtml",
       "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/gTzvKCDU1cvL8f5uT6zgruZx-KM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/z/72gkjIQrePNBSeo1LAbA/snapgram.io-peiil82vf516.jpg",
-      "data": "2026-12-20T21:56:34+00:00",
+      "imagem": "https://s2-g1.glbimg.com/T8Hmmz45RKHy7tDngreMcg1ks7Q=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/W/jqGEbFS3KEcU7SILPXUg/previsao-tempo-senador-jos-porf-rio-2026-12-21-image-today.jpeg",
+      "data": "2026-12-21T04:07:48+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "d61cead7feed69fccfcabf07dce3e1a5",
-      "titulo": "Criança é atropelada por carro em alta velocidade em Capanema, no Pará",
-      "descricao": "Câmera de segurança registrou o momento em que criança foi atropelada em Capanema, no Pará Reprodução. Uma criança ficou ferida após ser atropelada por um carro em alta velocidade na noite do último sábado (19), em Capanema, município localizado no nordeste do Pará. O caso aconteceu no bairro Aparecida e foi registrado por câmeras de segurança da área. O motorista do veículo fugiu sem prestar socorro, mas foi localizado e preso pela Polícia Civil. ✅ Clique e siga o canal do g1 PA no WhatsApp As imagens do circuito de segurança mostram que o caso ocorreu por volta das 20h46. Um motociclista estava com uma criança na moto. O menino desceu do veículo para que o homem estacionasse em frente a uma residência. Em questão de segundos, um carro surgiu na via em alta velocidade e atingiu a criança, que foi arremessada a metros de distância com o impacto do atropelamento. Logo após o acidente, o homem correu para socorrer a criança. Nesse momento, o motorista do carro engatou a marcha ré no veículo. O motociclista e outros moradores que testemunharam o acidente correram em direção ao carro e tentaram retirar o motorista de dentro do veículo. No entanto, o condutor conseguiu acelerar e fugiu do local. Moradores tentam retirar motorista do carro após atropelamento, mas homem consegue fugir. Reprodução. Estado de saúde e prisão do suspeito A criança foi socorrida e encaminhada para atendimento médico de urgência. De acordo com informações da Polícia Civil, a vítima permanece hospitalizada. O estado de saúde atualizado da criança não foi detalhado. Em nota, a Delegacia de Capanema informou que instaurou um procedimento para investigar o caso. Após buscas na região, o motorista do carro foi localizado e apresentado à unidade policial. Ele foi autuado em flagrante pelo crime de lesão corporal no trânsito majorada. Após os procedimentos cabíveis, o homem foi encaminhado ao sistema prisional, onde permanece à disposição da Justiça. Agora no g1 VÍDEOS: veja todas as notícias do Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/20/crianca-e-atropelada-por-carro-em-alta-velocidade-em-capanema-no-para.ghtml",
+      "id": "40e5fd4a3c7d4ded4af3f59f514984c8",
+      "titulo": "Previsão do tempo hoje para Santo Antônio do Tauá (PA): Sol e muitas nuvens à tarde; à noite ocorrem pancadas de chuva",
+      "descricao": "Previsão do tempo hoje em Santo Antônio do Tauá g1 A previsão do tempo para esta segunda-feira (21) para Santo Antônio do Tauá (PA) é de sol e muitas nuvens à tarde. À noite ocorrem pancadas de chuva. As máximas são de 34°C e as mínimas de 25°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com algumas nuvens. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previsão do tempo para amanhã em Santo Antônio do Tauá, terça (22) Para esta terça (22), a previsão é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. Veja a previsão do tempo para os próximos dias em Santo Antônio do Tauá (PA). Previsão do tempo nos próximos 8 dias em Santo Antônio do Tauá g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/21/previsao-do-tempo-hoje-para-santo-antonio-do-taua-pa-sol-e-muitas-nuvens-a-tarde-a-noite-ocorrem-pancadas-de-chuva.ghtml",
       "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/kn-Y7eWEXzurJoa2yZ_RG9F8SzE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/I/m/akVaxqQ6mRpRnREtiRAQ/capanema.jpeg",
-      "data": "2026-12-20T17:16:00+00:00",
+      "imagem": "https://s2-g1.glbimg.com/vfuZB_BULpJWCbkOOtGyazW8sTw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/w/2/NGx7VQTpC713Q7HnYzwA/previsao-tempo-santo-ant-nio-do-tau-2026-12-21-image-today.jpeg",
+      "data": "2026-12-21T04:06:55+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "379328e93c1730515e1c2a6198662a87",
+      "titulo": "Quer desfilar no Grupo Especial do Rio em 2027? Fantasias da Beija-Flor, Portela e Mangueira estão à venda",
+      "descricao": "Fantasias das alas comerciais da Portela para o Carnaval 2027. Coringa de Jacarezinho | ALA 19. Fotos: Diego Mendes/@s1fotografiaecomunicacao | Reprodução @oficialportela Saiba como garantir uma fantasia e ter acesso a uma experiência diferente no carnaval do Rio de Janeiro. O post Quer desfilar no Grupo Especial do Rio em 2027? Fantasias da Beija-Flor, Portela e Mangueira estão à venda apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/quer-desfilar-no-grupo-especial-do-rio-em-2027-fantasias-da-beija-flor-portela-e-mangueira-estao-a-venda/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/09/convertida_1320x768_SaveClip_App_828364050_18641589211053759_5089012689232041624_n.jpg",
+      "data": "2026-12-21T02:19:34+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "98fd8b8a44fe06bec8a8099fed346277",
+      "titulo": "Quem é Amadeu Brutus, vencedor do The Voice Brasil 2026?",
+      "descricao": "Conheça o grande campeão da temporada 2026 O post Quem é Amadeu Brutus, vencedor do The Voice Brasil 2026? apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/quem-e-amadeu-brutus-vencedor-do-the-voice-brasil-2026/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-1000469211-746557.jpg",
+      "data": "2026-12-21T01:33:35+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "cdcb74f661e97f806b27543608cbfcfa",
+      "titulo": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
+      "descricao": "Jovem é assassinado a tiros enquanto pedalava em Itupiranga",
+      "link": "https://www.oliberal.com/policia/jovem-e-assassinado-a-tiros-enquanto-pedalava-em-itupiranga-1.1206144",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206146%3A1797809945%2Fjovem%2520morto%2520em%2520itupiranga.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-21T01:24:08.359360+00:00",
       "categoria": "PARÁ"
     }
   ]
