@@ -1,6 +1,76 @@
 {
-  "atualizado": "2026-12-23T14:07:44.532286+00:00",
+  "atualizado": "2026-12-23T20:01:37.615120+00:00",
   "noticias": [
+    {
+      "id": "391d9462b13599be501f3d3bea7d363f",
+      "titulo": "Paysandu prepara 'experiências' para o sócio-torcedor com acesso ao CT; entenda",
+      "descricao": "Paysandu prepara 'experiências' para o sócio-torcedor com acesso ao CT; entenda",
+      "link": "https://www.oliberal.com/esportes/paysandu/paysandu-prepara-experiencias-para-o-socio-torcedor-com-acesso-ao-ct-entenda-1.1206910",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.872519%3A1728564596%2F54055371777_311c8d6586_k.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-23T20:01:35.427050+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "7d94f259be7e179cc140467f7bccb86b",
+      "titulo": "Gilmar Mendes afirma que Deltan Dallagnol faz 'discurso farsesco de perseguição'",
+      "descricao": "Gilmar Mendes afirma que Deltan Dallagnol faz 'discurso farsesco de perseguição'",
+      "link": "https://www.oliberal.com/politica/gilmar-mendes-afirma-que-deltan-dallagnol-faz-discurso-farsesco-de-perseguicao-1.1206916",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-23T20:01:35.118848+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "3b66f3a88bb54ce779ba5496e1e97ceb",
+      "titulo": "Jovem de 25 anos é espancada a socos e chute em Cametá; PC apura o crime",
+      "descricao": "Jovem de 25 anos é espancada a socos e chute em Cametá; PC apura o crime",
+      "link": "https://www.oliberal.com/policia/jovem-de-25-anos-e-espancada-a-socos-e-chute-em-cameta-pc-apura-o-crime-1.1206914",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.711678%3A1699906589%2Fviol%2520domestica.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-23T20:01:34.807840+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "8d86b3d2c84acaf642cff8ab1b1994c4",
+      "titulo": "Jovem realiza sonho no futebol e se forma em Jornalismo pela UFPA com TCC sobre o Remo",
+      "descricao": "TCC recebeu conceito Excelente com uma pesquisa que uniu o jornalismo esportivo e o Clube do Remo. Fotos: Reprodução/Instagram @raulmartiiins. Raul Martins concluiu Jornalismo na UFPA com conceito Excelente em um TCC sobre o Clube do Remo, onde trabalha, e homenageou a família nas redes sociais. O post Jovem realiza sonho no futebol e se forma em Jornalismo pela UFPA com TCC sobre o Remo apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/bola/jovem-realiza-sonho-no-futebol-e-se-forma-em-jornalismo-pela-ufpa-com-tcc-sobre-o-remo/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_SaveClip_App_958155298_18667204657021608_2284912317189033567_n.jpg",
+      "data": "2026-12-23T19:52:38+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "c3f2aeab3f1090e37ad1f799e0ea17ed",
+      "titulo": "Ponte gigante de R$ 405 milhões no Pará já tem mais de 73% da construção concluída",
+      "descricao": "Com aproximadamente 700 metros de extensão, a gigantesca Ponte do Xingu está sendo construída sobre o rio, no Pará. Foto: divulgação/reprodução Ponte do Xingu terá 700 metros de extensão, investimento de R$ 405,6 milhões e vai substituir a travessia por balsas entre Anapu e Vitória do Xingu. O post Ponte gigante de R$ 405 milhões no Pará já tem mais de 73% da construção concluída apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/ponte-gigante-de-r-405-milhoes-no-para-ja-tem-mais-de-73-da-construcao-concluida/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/11/convertida_1320x768_Captura_de_tela_2026-11-28_135017.jpg",
+      "data": "2026-12-23T19:52:02+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "dca077fb47ab194395e288de7e42db88",
+      "titulo": "Filho é preso em flagrante após incendiar casa da própria mãe, em Belém; 'Sempre tive amor por ele'",
+      "descricao": "Incêndio destrói casas no bairro da Terra Firme, em Belém Um incêndio de grandes proporções atingiu três casas na noite desta terça-feira (22), no bairro da Terra Firme, em Belém. Um homem foi preso em flagrante pela Polícia Militar, suspeito de ter provocado o fogo na residência onde morava a mãe e a irmã. Segundo as investigações, ele estaria sob o efeito de entorpecentes no momento do crime. O caso ocorreu por volta das 21h, na Rua da Olaria. De acordo com o Corpo de Bombeiros, apesar da gravidade e dos severos danos materiais nas três estruturas atingidas, nenhuma pessoa ficou ferida. No entanto, uma cachorra morreu no local e três gatos de estimação estão desaparecidos. Família sofria ameaças O suspeito foi conduzido pelos policiais militares e apresentado na Divisão Especializada no Atendimento à Mulher (Deam) de Belém. Em depoimento à Polícia Civil, a irmã do homem confirmou que ela e a mãe sofriam ameaças constantes por parte dele. A mãe do suspeito, a autônoma Sueli Ferreira, precisou ser encaminhada para atendimento médico devido ao forte abalo emocional, mas passa bem. O homem foi autuado em flagrante por incêndio criminoso e segue à disposição da Justiça. Incêndio atinge casas na Terra Firme, em Belém. Reprodução/Redes sociais 'Sempre tive amor por ele', desabafa mãe Sueli Ferreira lamentou a situação e a dependência química do filho. Ela relatou a rotina de cuidados que mantinha com ele na tentativa de ajudá-lo, apesar do comportamento agressivo que ele apresentava. \"É a coisa mais triste para mim ter um filho drogado para fazer isso na minha casa. Eu lavava a roupa dele. Ele chegava de manhã cedo, batia na porta e eu abria: 'Vai tomar banho, meu filho'. Ele ia e tomava banho\", relatou Sueli. Mesmo diante das ameaças e do comportamento instável do filho sob o efeito de entorpecentes, a mãe conta que nunca o deixou desamparado. \"Às vezes ele me enganava, abria a porta e ia direto na panela dizer que queria comer. Eu nunca neguei comida para ele. Ele comia, tomava banho e se deitava. Poxa, eu sempre tive amor por ele\", desabafou. A casa de Sueli, foi totalmente destruída pelas chamas, fazendo com que a família perdesse todos os bens. Uma residência vizinha também foi completamente consumida pelo fogo, enquanto uma terceira casa vizinha teve a estrutura parcialmente comprometida. A Polícia Civil do Pará informou que as investigações continuam para esclarecer todos os detalhes do crime. Incêndio atinge casas na Terra Firme, em Belém Reprodução / Tv Liberal VÍDEOS: veja todas as notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/23/filho-e-preso-em-flagrante-apos-incendiar-casa-da-propria-mae-em-belem-sempre-tive-amor-por-ele.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/ADkRowEgVKhrasvxg2XSmqGgkQw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/d/u6TVjzSQuxeXpi5A5bKw/design-sem-nome.jpg",
+      "data": "2026-12-23T15:23:44+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "0040c22f6012dfbbd549065092de2248",
+      "titulo": "Pacientes com insuficiência renal denunciam falta de transporte para tratamento em Belém",
+      "descricao": "Pacientes de hemodiálise ficam sem transporte da prefeitura, em Belém Moradores de Belém que necessitam do transporte oferecido pela prefeitura para realizar sessões de hemodiálise estão sem o serviço. A única van que atende esse grupo de pacientes está parada para manutenção desde a última quarta-feira (16). Sem o veículo oficial, os pacientes precisam arcar com os custos de transporte por aplicativo ou recorrer ao transporte público coletivo. A suspensão do serviço foi comunicada aos pacientes pelo motorista da van, por meio de uma mensagem de aplicativo de celular. ✅ Clique e siga o canal do g1 Pará no WhatsApp A interrupção do serviço afeta diretamente a rotina de dona Maria e de seu esposo, o aposentado José, moradores de Outeiro, distrito da capital. Para o casal, a falta do transporte oferecido pela prefeitura gera um impacto financeiro e dificulta o acesso ao tratamento de saúde. \"Da outra vez que ficamos sem transporte, eles colocaram um carro pequeno para substituir, depois arrumaram uma outra van menor. Mas agora não colocaram nada\", lamenta dona Maria. Seu José, que passou recentemente por uma cirurgia nas pernas, relata a impossibilidade de usar o transporte público convencional na sua condição atual. \"Agora, sem outro transporte, como é que eu vou fazer? Não tem como. Eu não tenho nem como andar. Fui operado das pernas e tem hora que eu não sinto elas\", desabafa o aposentado. A hemodiálise é um procedimento essencial e ininterrupto para pacientes com insuficiência renal crônica, funcionando como um rim artificial para filtrar as toxinas e o excesso de líquido do sangue. A interrupção das sessões pode levar a graves complicações de saúde. Ao todo, a van da prefeitura atende 12 pessoas por viagem (seis pacientes e seis acompanhantes), três vezes por semana. Procedimento vital para filtrar o sangue de pacientes renais crônicos deve ser feito regularmente e não pode ser interrompido. Reprodução/ TV Liberal. Esta é a segunda vez em menos de seis meses que os pacientes denunciam problemas com o transporte sanitário em Belém. Em agosto deste ano, o serviço já havia sido interrompido pelo mesmo motivo, gerando reclamações dos usuários. Em nota, a Secretaria Municipal de Saúde de Belém (Sesma) informou que serviço de transporte para os pacientes de hemodiálise deve ser normalizado nesta quarta-feira (23). Moradores de Belém enfrentam dificuldades para chegar aos locais de tratamento após suspensão de serviço de transporte. Pedro Guerreiro/ Ag. Pará VÍDEOS: veja todas as notícias do Pará",
+      "link": "https://g1.globo.com/pa/para/noticia/2026/12/23/pacientes-com-insuficiencia-renal-denunciam-falta-de-transporte-para-tratamento-em-belem.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/7_wP2QAv6XQP6s4KZSHFZ3IGzSg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/M/P/Jv72AsTZeiG7gseiIPjg/tratamento.jpg-hemo.jpg",
+      "data": "2026-12-23T14:30:17+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "c3ab039c0dd3f2eb68cd3558dcefec72",
       "titulo": "Mulher morre ao ter a cabeça esmagada por carreta na avenida Tucunduba, em Belém",
@@ -9,76 +79,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206801%3A1798032735%2FWhatsApp%2520Image%25202026-12-23%2520at%252010.26.13.jpeg%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-23T14:07:43.689007+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "9eb9971d578f4d2df8cea205632fcbd1",
-      "titulo": "Esportes ao vivo: o que ver na TV nas festas de fim de ano, com Premier League, NBA, NFL e mais",
-      "descricao": "Esportes ao vivo: o que ver na TV nas festas de fim de ano, com Premier League, NBA, NFL e mais",
-      "link": "https://www.oliberal.com/esportes/esportes-ao-vivo-o-que-ver-na-tv-nas-festas-de-fim-de-ano-com-premier-league-nba-nfl-e-mais-1.1206804",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-23T14:07:43.533796+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "9dfe8fe0e86545468d9073f182a81ef1",
-      "titulo": "Sessão da Tarde: Qual filme vai passar na TV Globo hoje, quarta-feira (23/12)?",
-      "descricao": "Sessão da Tarde: Qual filme vai passar na TV Globo hoje, quarta-feira (23/12)?",
-      "link": "https://www.oliberal.com/cultura/televisao/sessao-da-tarde-qual-filme-vai-passar-na-tv-globo-hoje-quarta-feira-23-12-1.1206763",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1206802%3A1798033035%2Fimage%2520(4).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-23T14:07:43.263014+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "be061e576fe6bd13993d179a03f0c54f",
-      "titulo": "Após eliminar o Paysandu, equipes femininas do Remo chegam a duas finais no futsal",
-      "descricao": "Preparador físico do Remo é eleito destaque de 2026 após mais de 5 mil votos Preparador físico das equipes femininas de futebol e futsal do Clube do Remo, Renan Felizardo foi eleito Destaque do Ano de 2026 pelo CREF18/PA-AP. O post Após eliminar o Paysandu, equipes femininas do Remo chegam a duas finais no futsal apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/bola/apos-eliminar-o-paysandu-equipes-femininas-do-remo-chegam-a-duas-finais-no-futsal/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_9110.JPG.jpeg",
-      "data": "2026-12-23T14:00:06+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "fb8c8e5a8561e834c35bc6fac0dcce1a",
-      "titulo": "O país que trocou o Natal pelo Dia da Família há mais de 100 anos",
-      "descricao": "O Uruguai é um dos países mais conhecidos da América Latina por seu modelo de Estado laico. Desde 1919, o Natal deixou de ser reconhecido oficialmente como uma celebração religiosa. Desde 1919, o Uruguai não reconhece o Natal como feriado religioso e celebra oficialmente o Dia da Família, em meio a um processo de separação entre Estado e Igreja. O post O país que trocou o Natal pelo Dia da Família há mais de 100 anos apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/cotidiano/o-pais-que-trocou-o-natal-pelo-dia-da-familia-ha-mais-de-100-anos/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/681254434_1274837438143283_3251993228273648207_n.jpg",
-      "data": "2026-12-23T14:00:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "ea55de0d40cdcdbe50cfa6c9745e7106",
-      "titulo": "Professor é resgatado após ficar à deriva na Baía do Marajó; VÍDEO mostra resgate",
-      "descricao": "Professor é resgatado após ficar à deriva na Baía do Marajó, no PA Um professor de educação física identificado como Renato Lopes foi resgatado após ficar à deriva na Baía do Marajó, no Pará. Um vídeo mostra o resgate e viralizou nas redes sociais. O resgate ocorreu na última segunda-feira (21). Segundo amigos de Renato, ele teria caído de um barco por volta das 3h da segunda (21), durante uma viagem de Curralinho, no arquipélago do Marajó, a Belém. As circunstâncias da queda ainda não foram esclarecidas. Cerca de 13 horas depois, por volta de 17h30, Renato foi avistado por passageiros de uma balsa que fazia viagem para o Amapá. \"A sorte que viram\", disse um das pessoas que estava na balsa durante o vídeo que mostra Renato ainda dentro da água, pouco antes do resgate. Professor foi avistado por passageiros de balsa que passava pelo local. Ele foi resgatado em seguida. Reprodução / Redes sociais ✅ Siga o canal do g1 Pará no WhatsApp De acordo com a Capitania dos Portos, Renato estava nas proximidades da ilha do Capim, na Baía do Marajó. A gravação mostra quando duas boias ligadas à balsa foram jogadas em direção ao professor, que nadou até um dos objetos e foi puxado por passageiros até que entrasse na embarcação. Um homem chegou a ficar para fora da balsa para ajudar no resgate. Quem acompanhou o momento, aplaudiu e comemorou. Não há informações sobre o local exato em que Renato estava no momento em que foi avistado nem sobre a distância para o ponto em que caiu no rio. Depois do resgate, o barco seguiu para Macapá, no Amapá. Ao g1, um amigo do professor, Alailson Formento, informou que ele está bem e que familiares e amigos se juntaram para pagar a passagem de avião para que Renato volte ao Pará. \"Ele está em Macapá sob cuidados médicos e vai vir para Belém depois do Natal\", completou o diretor regional de ensino de Curralinho, cidade onde Renato trabalha. A Marinha informou que não foi acionada para o caso. A Polícia Civil (PC) disse que, até o momento, não há registro da ocorrência. A Delegacia Fluvial vai realizar diligências para apurar o ocorrido. VÍDEOS com as principais notícias do Pará Acesse outras notícias do estado no g1 Pará.",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/23/professor-e-resgatado-apos-ficar-a-deriva-na-baia-do-marajo-video-mostra-resgate.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/ajjqjmgW5ZdoiTYSxzKLGt3yx-8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/h/2/OWBLgKTkCGWUnPPWEwNg/geral-g1-111-.png",
-      "data": "2026-12-23T13:16:11+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "8bbc63cb6d343ad8d0d035252b4cac63",
-      "titulo": "Clint Eastwood morre aos 96 anos; lenda do cinema venceu 4 Oscars",
-      "descricao": "Clint Eastwood morre aos 96 anos; lenda do cinema venceu 4 Oscars",
-      "link": "https://www.oliberal.com/cultura/clint-eastwood-morre-aos-96-anos-lenda-do-cinema-venceu-4-oscars-1.1206727",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.288173%3A1595522623%2F2020-07-22T233039Z_1_LYNXNPEG6L1UN_RTROPTP_4_GENTE-CLINTEASTWOOD-PROCESSO-NOME.JPG%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-23T06:20:16.097426+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "1e90c8d6e670922fa89422338d677024",
-      "titulo": "Previsão do tempo hoje para Xinguara (PA): Muitas nuvens o dia todo, com aberturas de sol",
-      "descricao": "Previsão do tempo hoje em Xinguara g1 A previsão do tempo para esta quarta-feira (23) para Xinguara (PA) é de muitas nuvens o dia todo, com aberturas de sol. As máximas são de 34°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com algumas nuvens. À noite, muitas nuvens. Previsão do tempo de hoje Previsão do tempo para amanhã em Xinguara, quinta (24) Para esta quinta (24), a previsão é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. Veja a previsão do tempo para os próximos dias em Xinguara (PA). Previsão do tempo nos próximos 8 dias em Xinguara g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
-      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/23/previsao-do-tempo-hoje-para-xinguara-pa-muitas-nuvens-o-dia-todo-com-aberturas-de-sol.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/fANJBIX7m41ndy-zmgWYpi8o1wU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/j/Y7dmHZT6ul9DVhzS9vcA/previsao-tempo-xinguara-2026-12-23-image-today.jpeg",
-      "data": "2026-12-23T04:06:48+00:00",
       "categoria": "PARÁ"
     }
   ]
