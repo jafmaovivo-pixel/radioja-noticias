@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-25T14:24:03.097203+00:00",
+  "atualizado": "2026-12-25T19:58:02.563747+00:00",
   "noticias": [
+    {
+      "id": "42faec2b653ad0a962ebcccea1d8b2f1",
+      "titulo": "Moradores encontram água azul ao abrir torneiras e situação vira piada, em Belém",
+      "descricao": "Moradores encontram água azul ao abrir torneiras e situação vira piada, em Belém",
+      "link": "https://www.oliberal.com/belem/moradores-encontram-agua-azul-ao-abrir-torneiras-e-situacao-vira-piada-em-belem-1.1207310",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207311%3A1798226468%2FMoradores%2520encontram%2520%C3%A1gua%2520azul%2520ao%2520abrir%2520torneiras%2520e%2520situa%C3%A7%C3%A3o%2520vira%2520piada%2C%2520em%2520Bel%C3%A9m.jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-25T19:58:01.246376+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "b3c6aace8d06ec69eccb26ab4ef89722",
+      "titulo": "Bloco Império Romano realiza primeiro grito de Carnaval de Belém nesta sexta-feira (25)",
+      "descricao": "Bloco Império Romano realiza primeiro grito de Carnaval de Belém nesta sexta-feira (25)",
+      "link": "https://www.oliberal.com/belem/bloco-imperio-romano-realiza-primeiro-grito-de-carnaval-de-belem-nesta-sexta-feira-25-1.1207312",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207313%3A1798227297%2FBloco%2520Imp%C3%A9rio%2520Romano%2520realiza%2520primeiro%2520grito%2520de%2520Carnaval%2520de%2520Bel%C3%A9m%2520nesta%2520sexta-feira%2520(25).jpeg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-25T19:58:01.027275+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "43416cee52ac7bf0953eac19b7742db3",
+      "titulo": "Kuwait diz ter sido alvo de drones lançados do Iraque e pede providências ao governo iraquiano",
+      "descricao": "Kuwait diz ter sido alvo de drones lançados do Iraque e pede providências ao governo iraquiano",
+      "link": "https://www.oliberal.com/mundo/kuwait-diz-ter-sido-alvo-de-drones-lancados-do-iraque-e-pede-providencias-ao-governo-iraquiano-1.1207314",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-25T19:58:00.808983+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "0848a93125a29d9899007c4bcb2e04d8",
+      "titulo": "Remo não aceita mudar estreia do Parazão, e show de Anitta cria impasse no Mangueirão",
+      "descricao": "Show de Anitta já vende ingressos, mas Remo resiste a mudar jogo no Mangueirão Um conflito de agendas promete colocar o Clube do Remo e o show da cantora Anitta no mesmo dia no Estádio do Mangueirão, no dia 9 de janeiro. Foto: João Caio / Agência Pará O post Remo não aceita mudar estreia do Parazão, e show de Anitta cria impasse no Mangueirão apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/bola/remo-nao-aceita-mudar-estreia-do-parazao-e-show-de-anitta-cria-impasse-no-mangueirao/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/10/convertida_1320x768_SaveClip_App_785363445_18770058910009037_8143652545347404333_n.jpg",
+      "data": "2026-12-25T18:33:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "57ebafafe9c25ced0e86b0999c94549a",
+      "titulo": "Aos 12 anos, ela abriu mão das férias para trabalhar e hoje comanda um império do varejo",
+      "descricao": "A trajetória de Luiza Trajano começou no balcão de uma loja familiar e chegou aos principais espaços de decisão do varejo. Foto: divulgação/reprodução Empresária iniciou a trajetória na loja da família, passou por diferentes setores da empresa e construiu uma carreira marcada por dedicação, atendimento ao cliente e inovação. O post Aos 12 anos, ela abriu mão das férias para trabalhar e hoje comanda um império do varejo apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/brasil/aos-12-anos-ela-abriu-mao-das-ferias-para-trabalhar-e-hoje-comanda-um-imperio-do-varejo/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_images_-_2026-12-24T163538_421.jpg",
+      "data": "2026-12-25T18:00:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "77a89cb0952980aae6f47c5ca38cb8e7",
       "titulo": "Endrick mantém desejo de deixar Real e não desiste de transferência para o Milan, diz site",
@@ -9,26 +59,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1200968%3A1796321211%2Fendrick_1792413125_4011373677373927705_5778026613.jpg%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-25T14:24:00.174689+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "df053f2efeecabe4d92bff3cbe4b22ad",
-      "titulo": "EUA vão avaliar restrições a empresas que transferem empregos qualificados para o exterior",
-      "descricao": "EUA vão avaliar restrições a empresas que transferem empregos qualificados para o exterior",
-      "link": "https://www.oliberal.com/mundo/eua-vao-avaliar-restricoes-a-empresas-que-transferem-empregos-qualificados-para-o-exterior-1.1207235",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.998182%3A1753724902%2F3067.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T14:23:59.657745+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "5fad0df042cffd141a17ff470373960e",
-      "titulo": "Sessão da Tarde: Qual filme vai passar na TV Globo hoje, sexta-feira (25/12)?",
-      "descricao": "Sessão da Tarde: Qual filme vai passar na TV Globo hoje, sexta-feira (25/12)?",
-      "link": "https://www.oliberal.com/cultura/televisao/sessao-da-tarde-qual-filme-vai-passar-na-tv-globo-hoje-sexta-feira-25-12-1.1207053",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207062%3A1798122522%2Fimage%2520(4).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T14:23:59.481670+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -42,26 +72,6 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "dd877668e0c6f667eb32da503cd04a59",
-      "titulo": "Rotam do Pará dá ‘Feliz Natal’ e derruba ladrão conhecido como ‘Bambu’",
-      "descricao": "A Rotam do Pará deu um \"Feliz Natal\" diferente e derrubou um ladrão conhecido como Bambu no município de Marituba, na Grande Belém. Foto: Reprodução A Rotam do Pará deu um \"Feliz Natal\" diferente e derrubou um ladrão conhecido como Bambu no município de Marituba, na Grande Belém. O post Rotam do Pará dá ‘Feliz Natal’ e derruba ladrão conhecido como ‘Bambu’ apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/policia/rotam-do-para-da-feliz-natal-e-derruba-ladrao-conhecido-como-bambu/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/NATAL-ROTAM.jpg",
-      "data": "2026-12-25T14:07:35+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "16251af21a7bc90ba1bf0a2f740ccdf5",
-      "titulo": "Uma nova variante da Covid-19 está se espalhando pelo Brasil; veja o que se sabe",
-      "descricao": "Nova variante do coronavírus avança em meio ao crescimento de casos graves no Brasil Uma nova linhagem do coronavírus, identificada como PJ.2.1, já circula em todas as regiões do Brasil e se tornou a mais encontrada nas amostras analisadas no país. O avanço foi identificado pela Fundação Oswaldo Cruz (Fiocruz), com base em exames que identificam as características genéticas do vírus. A variante chegou ao Brasil no final de […] O post Uma nova variante da Covid-19 está se espalhando pelo Brasil; veja o que se sabe apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/dr-responde/uma-nova-variante-da-covid-19-esta-se-espalhando-pelo-brasil-veja-o-que-se-sabe/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/04/convertida_1200x628_coronavirus-1669754981761_v2_900x506_jpg.jpg",
-      "data": "2026-12-25T13:38:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
       "id": "148b7cf6ea82550445ff8aa47c50827f",
       "titulo": "Círio do Menino Deus reúne fiéis em procissão neste Natal em Marituba, na Grande Belém",
       "descricao": "Círio do Menino Deus em Marituba Moisés Nascimento/ Arquivo TV Liberal A Arquidiocese de Belém realiza nesta sexta-feira (25), Dia de Natal, a 71ª edição do Círio do Menino Deus, em Marituba, na Região Metropolitana de Belém. A programação reúne fiéis em celebrações religiosas e na tradicional procissão pelas ruas do município. A programação começou com uma missa às 7h, na Paróquia Bom Pastor, localizada no Conjunto Nova Marituba, no bairro Parque das Palmeiras. A celebração foi presidida por Dom Alberto Taveira Corrêa, arcebispo emérito de Belém. Após a missa, os fiéis seguem em procissão até a Igreja Matriz do Menino Deus. O percurso passa pelas ruas Imperial, da Pirelli, da escola Santa Teresa D’Ávila, Decoville, Antônio Bezerra Falcão, Pedro Mesquita, Padre Romeu, 21 de Abril e Fernando Guilhon. Na chegada à Igreja Matriz, será celebrada uma missa presidida pelo vigário paroquial, padre Romeu Ferreira. As festividades serão encerradas com uma celebração às 18h, presidida pelo pároco, cônego João Paulo Celestino. ✅ Clique e siga o canal do g1 Pará no WhatsApp Festividade A programação do Círio do Menino Deus ocorre desde o dia 17 de dezembro, na Paróquia Menino Deus, em Marituba. Neste ano, a festividade teve como tema “O Verbo Divino se fez Carne e habitou entre nós”. Durante o período, a programação conta com missas todas as noites, às 19h, presididas por padres convidados, além de atividades culturais. Entre as atividades realizadas estão o Círio das Crianças, no domingo (20), com missa às 8h, presidida pelo pároco, cônego João Paulo, e a Missa da Trasladação, na quarta-feira (23), às 19h, celebrada pelo padre Paulo João. Após a celebração, a imagem segue da Paróquia Menino Deus até a Paróquia Bom Pastor. Na véspera de Natal, quinta-feira (24), também foi realizada a Vigília de Natal. Agora no g1 Vídeos com as principais notícias do Pará",
@@ -69,16 +79,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/naSwSMBobZ8gCc-e440PQqiGtTc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/q/QMKTFSSfijYTYcSTZatQ/sem-titulo.png",
       "data": "2026-12-25T12:56:18+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "388cc236ff8db97e6859a86e07843b25",
-      "titulo": "F1: Hamilton quer ex-rival como chefe da Ferrari em 2027, e conversas avançam",
-      "descricao": "F1: Hamilton quer ex-rival como chefe da Ferrari em 2027, e conversas avançam",
-      "link": "https://www.oliberal.com/esportes/f1-hamilton-quer-ex-rival-como-chefe-da-ferrari-em-2027-e-conversas-avancam-1.1207201",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T06:38:58.013136+00:00",
       "categoria": "PARÁ"
     }
   ]
