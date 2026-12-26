@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-25T23:40:39.747559+00:00",
+  "atualizado": "2026-12-26T03:44:04.490012+00:00",
   "noticias": [
+    {
+      "id": "0f53ee6f4f7ca863c1f940974d1ae171",
+      "titulo": "Em Portugal, Abel Ferreira deseja Feliz Natal vestindo peça do Palmeiras",
+      "descricao": "Em Portugal, Abel Ferreira deseja Feliz Natal vestindo peça do Palmeiras",
+      "link": "https://www.oliberal.com/esportes/futebol/em-portugal-abel-ferreira-deseja-feliz-natal-vestindo-peca-do-palmeiras-1.1207392",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207393%3A1798244429%2Fabel.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-26T03:44:03.646391+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "ca92f7eb7cfacafc9c845848d3fe357e",
+      "titulo": "Netflix anuncia o retorno de 19 séries para 2027, incluindo 'Wandinha' e 'One Piece'",
+      "descricao": "Netflix anuncia o retorno de 19 séries para 2027, incluindo 'Wandinha' e 'One Piece'",
+      "link": "https://www.oliberal.com/cultura/netflix-anuncia-o-retorno-de-19-series-para-2027-incluindo-wandinha-e-one-piece-1.1207394",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207395%3A1798244947%2Fwandinha.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-26T03:44:03.357278+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "19faf4d89a81ce10ff7f30c28f5fafc0",
+      "titulo": "Homem é morto a facadas e outro fica ferido em ataque, em Chaves, no Marajó",
+      "descricao": "Homem é morto a facadas e outro fica ferido em ataque, em Chaves, no Marajó",
+      "link": "https://www.oliberal.com/policia/homem-e-morto-a-facadas-e-outro-fica-ferido-em-ataque-em-chaves-no-marajo-1.1207390",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207398%3A1798246263%2Fv%C3%ADtimas.JPG%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-26T03:44:03.069832+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "ed1ffd52ace9fb2854de4a6c025405ae",
+      "titulo": "Incêndio em casa de repouso mata 13 idosos no dia de Natal",
+      "descricao": "Incêndio atingiu lar de idosos em Porto Belo (SC) na noite de sexta (25) Fogo começou por volta das 19h20 na Casa de Repouso Lírio do Campo, onde cerca de 20 idosos estavam no momento das chamas O post Incêndio em casa de repouso mata 13 idosos no dia de Natal apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/incendio-lar-idosos-porto-belo-13-mortos/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-incendio-abrigo-idosos-porto-belo-696392-749347.jpg",
+      "data": "2026-12-26T01:50:41+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "ae11a71ae6d25418c8ee0869a5243d9f",
+      "titulo": "Salário mínimo de R$ 1.743 terá duas mudanças no valor da hora em 2027",
+      "descricao": "Decreto estabelece regras para o cálculo do salário mínimo por hora. Foto: divulgação/reprodução O piso nacional começa a valer em janeiro com uma referência de R$ 8,30 por hora, mas o cálculo muda em dezembro. Decreto estabelece novos divisores para a jornada de trabalho e exige atenção das empresas na preparação da folha de pagamento. O post Salário mínimo de R$ 1.743 terá duas mudanças no valor da hora em 2027 apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/seu-bolso/salario-minimo-de-r-1-743-tera-duas-mudancas-no-valor-da-hora-em-2027/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_images_94.jpg",
+      "data": "2026-12-26T01:37:05+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "eb9bb49ae62b9e75c690a815125b3482",
       "titulo": "Novo caso de Mpox em Santarém é confirmado e acompanhado por Secretaria Municipal de Saúde",
@@ -9,46 +59,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.856250%3A1725043042%2Fmpox.PNG%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-25T23:40:38.679437+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "c20a59b7fc095e1bad54f12fc9d279a1",
-      "titulo": "Shawn Mendes compartilha registro ao lado de Bruna Marquezine no Natal",
-      "descricao": "Shawn Mendes compartilha registro ao lado de Bruna Marquezine no Natal",
-      "link": "https://www.oliberal.com/cultura/celebridades/shawn-mendes-compartilha-registro-ao-lado-de-bruna-marquezine-no-natal-1.1207381",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207383%3A1798240433%2Fbs.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T23:40:38.418822+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "49e00c890ac3be86705737a389b860ec",
-      "titulo": "Pitty publica fotos de descanso na piscina durante o feriado de Natal",
-      "descricao": "Pitty publica fotos de descanso na piscina durante o feriado de Natal",
-      "link": "https://www.oliberal.com/cultura/celebridades/pitty-publica-fotos-de-descanso-na-piscina-durante-o-feriado-de-natal-1.1207384",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207385%3A1798241762%2Fpitty.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T23:40:38.270713+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "01033f179c969edb51e16085cafe9678",
-      "titulo": "Influenciadora de Manaus é sequestrada por 8 homens armados na véspera de Natal",
-      "descricao": "A influenciadora digital Adria Mendes, de Manaus, viveu momentos de terror na véspera de Natal, após ser sequestrada por oito homens armados. Foto: Reprodução A influenciadora digital Adria Mendes, de Manaus, viveu momentos de terror na véspera de Natal, após ser sequestrada por oito homens armados. O post Influenciadora de Manaus é sequestrada por 8 homens armados na véspera de Natal apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/policia/influenciadora-de-manaus-e-sequestrada-por-8-homens-armados-na-vespera-de-natal/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/INFLUENCIADORA-MANAUS-1-1.jpg",
-      "data": "2026-12-25T23:36:50+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "37bee466917b7c8fdd4caf578f99e5e5",
-      "titulo": "Incêndio destrói restaurante na véspera de Natal e mata uma das proprietárias",
-      "descricao": "Brenda Gabriele Oliveira dos Anjos morreu aos 24 anos após um incêndio atingir o restaurante do qual era proprietária. Foto: reprodução Brenda Gabriele Oliveira dos Anjos preparava uma ceia de Natal com outras duas mulheres quando as chamas atingiram o estabelecimento; companheira fez homenagem nas redes sociais. O post Incêndio destrói restaurante na véspera de Natal e mata uma das proprietárias apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/brasil/incendio-destroi-restaurante-na-vespera-de-natal-e-mata-uma-das-proprietarias/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_images_-_2026-12-25T171943_903.jpg",
-      "data": "2026-12-25T23:35:34+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -69,16 +79,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/KXRLhhYbX167f-_3EqUaTR2iA3M=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/v/D/UHVPsnQoiB8FpwTZJLpw/apreende.jpg",
       "data": "2026-12-25T21:01:55+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "42faec2b653ad0a962ebcccea1d8b2f1",
-      "titulo": "Moradores encontram água azul ao abrir torneiras e situação vira piada, em Belém",
-      "descricao": "Moradores encontram água azul ao abrir torneiras e situação vira piada, em Belém",
-      "link": "https://www.oliberal.com/belem/moradores-encontram-agua-azul-ao-abrir-torneiras-e-situacao-vira-piada-em-belem-1.1207310",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207311%3A1798226468%2FMoradores%2520encontram%2520%C3%A1gua%2520azul%2520ao%2520abrir%2520torneiras%2520e%2520situa%C3%A7%C3%A3o%2520vira%2520piada%2C%2520em%2520Bel%C3%A9m.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-25T19:58:01.246376+00:00",
       "categoria": "PARÁ"
     }
   ]
