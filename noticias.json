@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-26T20:33:16.348261+00:00",
+  "atualizado": "2026-12-27T00:13:33.711261+00:00",
   "noticias": [
+    {
+      "id": "234fe483d3d3015517217d589d5d0a02",
+      "titulo": "Justiça suspende festas com aparelhagens no Campo do Pedreira, em Mosqueiro",
+      "descricao": "Justiça suspende festas com aparelhagens no Campo do Pedreira, em Mosqueiro",
+      "link": "https://www.oliberal.com/policia/justica-suspende-festas-com-aparelhagens-no-campo-do-pedreira-em-mosqueiro-1.1207531",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.916868%3A1739109208%2Fefe7de693469ea7c02dcf02ad72ac296.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T00:13:32.468832+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "ffca757d94517ce0b9c2a7403bb8cd63",
+      "titulo": "Rogério Márcico, ator e dublador de Barney, dos Flintstones, morre aos 96 anos",
+      "descricao": "Rogério Márcico, ator e dublador de Barney, dos Flintstones, morre aos 96 anos",
+      "link": "https://www.oliberal.com/cultura/rogerio-marcico-ator-e-dublador-de-barney-dos-flintstones-morre-aos-96-anos-1.1207546",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T00:13:32.360920+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "9ac2dd5e0f05cef1a2a371cc18ef07d5",
+      "titulo": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
+      "descricao": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
+      "link": "https://www.oliberal.com/policia/incendio-destroi-cabine-de-bitrem-na-transamazonica-em-novo-repartimento-1.1207545",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207547%3A1798328157%2Fcarreta%2520pega%2520fogo%2520em%2520novo%2520repartimento.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T00:13:32.248499+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "5ab3a528381290e01723f8b2fd0b856e",
+      "titulo": "Quase 30 bairros de Belém e Ananindeua ficam sem água neste sábado; veja o que diz a Águas do Pará",
+      "descricao": "Bairros como Marco, Souza e Curió-Utinga estão entre as áreas afetadas nesta quinta-feira (17). - Foto reprodução: Agência Brasil Moradores de quase 30 bairros de Belém e Ananindeua enfrentam falta de água na noite deste sábado (26). A Águas do Pará não informou prazo para normalizar o fornecimento. O post Quase 30 bairros de Belém e Ananindeua ficam sem água neste sábado; veja o que diz a Águas do Pará apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/quase-30-bairros-de-belem-e-ananindeua-ficam-sem-agua-neste-sabado-veja-o-que-diz-a-aguas-do-para/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_torneira_de_agua.jpg",
+      "data": "2026-12-27T00:06:20+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "24351246ed060c66a0498d459612a45f",
+      "titulo": "Casal usa helicóptero do Graesp em ensaio de noivado e fotos chamam atenção no Pará",
+      "descricao": "Camila e Bruno celebraram o noivado em ensaio com helicóptero do Graesp, no Pará. Fotos: Reprodução/Instagram Camila Vasconcelos e Bruno Gaspar escolheram uma aeronave do Grupamento Aéreo de Segurança Pública do Pará como cenário para as fotografias que celebram o noivado. O post Casal usa helicóptero do Graesp em ensaio de noivado e fotos chamam atenção no Pará apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/estudante-de-enfermagem-anuncia-noivado-com-operador-aerotatico-em-ensaio-com-helicoptero-no-para/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/noivado-Graesp.jpg",
+      "data": "2026-12-26T23:30:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "d5ac4b713ba68e7c35390c3455e87176",
       "titulo": "Liverpool só empata com Hull City e perde chance de se aproximar dos líderes da Premier League",
@@ -12,26 +62,6 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "70310e389d82f2f4e77a33b9a4f72afd",
-      "titulo": "Fiepa projeta avanço da indústria paraense em 2027 com foco na exportação e na bioeconomia",
-      "descricao": "Fiepa projeta avanço da indústria paraense em 2027 com foco na exportação e na bioeconomia",
-      "link": "https://www.oliberal.com/economia/fiepa-projeta-avanco-da-industria-paraense-em-2027-com-foco-na-exportacao-e-na-bioeconomia-1.1207298",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207299%3A1798220388%2FAlex%2520Carvalho%2C%2520Presidente%2520da%2520FIEPA.%2520Foto%2520Wagner%2520Santana.%2520_MG_5272%2520(4).JPG%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-26T20:33:14.869975+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "75e563117df22a5ec3b4a1644944d3e3",
-      "titulo": "Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção",
-      "descricao": "Lula diz que Neymar é único craque do Brasil e detona nível atual da seleção",
-      "link": "https://www.oliberal.com/esportes/lula-diz-que-neymar-e-unico-craque-do-brasil-e-detona-nivel-atual-da-selecao-1.1207521",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1123850%3A1779305545%2F53174233619_bd5e5d2877_h.jpg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-26T20:33:14.655218+00:00",
-      "categoria": "PARÁ"
-    },
-    {
       "id": "6e6086b85e5944b25e300e5cc380eb62",
       "titulo": "Marujada de Bragança, tradição de 228 anos, reúne fé, dança e devoção a São Benedito, no Pará",
       "descricao": "Marujada reúne devotos de São Benedito em Bragança, no Pará As homenagens a São Benedito, o \"santo preto\", ganharam tom mais especial na sexta-feira (25), quando os rituais também reverenciaram o nascimento de Jesus Cristo, na Marujada, festividade de religiosidade e manifestação cultural em Bragança, no nordeste do Pará. Para homenagear o Menino Jesus, os marujos e marujas vestiram trajes especiais nas cores azul e branco, colorindo as ruas históricas do município. A festividade, que atrai milhares de devotos e turistas, segue com programação ao longo de todo este sábado (26). ✅ Receba as notícias do g1 Pará direto no WhatsApp A festividade tem início na Igreja de São Benedito, onde o grupo de esmolações entoa a ladainha em latim, mantendo viva a mesma tradição iniciada pelos negros escravizados no século XVIII. Após as orações, o cortejo segue pelas ruas da cidade carregando as três imagens de São Benedito, que representam as praias, as colônias e os campos, até o Barracão da Marujada. No barracão, o ritmo toma conta do ambiente. Ao som ao vivo da rabeca, instrumento que dita o compasso da festa, os participantes dançam ritmos tradicionais da cultura paraense, como: Valsa; Xote; Mazurca; Retumbão; Contra-dança (marcada por uma grande roda e troca de pares). Marujada de São Benedito, em Bragança Marcos Santos/Ag. Pará Origem histórica A história da Marujada remonta ao dia 3 de setembro de 1798. Naquela época, quatorze escravizados que trabalhavam em fazendas da zona rural de Bragança pediram permissão aos senhores para fundar a Irmandade de São Benedito e realizar a primeira festa em homenagem ao santo. Como forma de agradecimento pela autorização concedida, os negros dançaram a Marujada. Segundo João Batista, presidente da Marujada, a permissão dada pelos benfeitores da época deu início a essa tradição que hoje completa 228 anos de história. \"É uma herança de fé e resistência que se mantém viva no coração de Bragança\", afirma o presidente da Marujada, João Batista. Na Marujada de Bragança, as mulheres são maioria e exercem papel de liderança. A figura da \"Capitoa\" representa a autoridade máxima entre os marujos e marujas durante as danças e rituais. A devoção ao \"Glorioso\" é transmitida de pais para filhos. Durante as apresentações, é comum ver casais dançando com crianças de colo, garantindo que as futuras gerações deem continuidade à festividade. Além do aspecto religioso e cultural, a Marujada promove a solidariedade. Em um clube da cidade, a juíza da festa ofereceu um almoço especial para mais de 700 participantes, momento que foi encerrado com a emocionante oração do \"Bendito\". A grandiosidade da festa atrai turistas de diversas regiões do Brasil. Para muitos, o primeiro contato com a Marujada é inesquecível. Programação A Marujada de Bragança continua durante todo o sábado com apresentações culturais. O encerramento oficial das festividades de hoje está previsto para as 23h30, com dois dos momentos mais aguardados pelo público, a derrubada do mastro e o tradicional \"abraço\" na Igreja de São Benedito. VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
@@ -39,36 +69,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/0KCIWKTSv-EJYfSnia8NMbndOxI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/s/wp47srRQGRoWerlj1DxA/20260302171741-gc00075082-f00291635.webp",
       "data": "2026-12-26T20:26:26+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "45c817821b4deb2d1f1ca6b254766ee2",
-      "titulo": "Um brinde a 2027 com cordeiro, polpetone e sabores que surpreendem",
-      "descricao": "Sushi Ruy Barbosa coloca novos sabores em cena para fechar o ano O festejado Sushi Ruy Barbosa lançou a última Seleção do Chef de 2026 com dois pratos autorais e é mais quem tá correndo pra provar as novidades! O post Um brinde a 2027 com cordeiro, polpetone e sabores que surpreendem apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/toda/sabor/um-brinde-a-2027-com-cordeiro-polpetone-e-sabores-que-surpreendem/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/CORDEIRO-E-POLPETONE-NO-TEMPLO-DO-SUSHI-foto-prinaipal-26-dez.png",
-      "data": "2026-12-26T20:01:18+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "8eb8eaf3cc5cdad4264f5cd0e760e8fb",
-      "titulo": "Filho de Leandro reconhecido após a morte do cantor herdou 2 fazendas, criação de gado e motel",
-      "descricao": "Leandro Borges recebeu parte da herança do cantor após o reconhecimento da paternidade. Fotos: Reprodução/INstagram Leandro Borges Costa se aproximou da família paterna aos 17 anos, tornou-se dentista e assumiu a administração de parte do patrimônio deixado pelo sertanejo. O post Filho de Leandro reconhecido após a morte do cantor herdou 2 fazendas, criação de gado e motel apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/entretenimento/tdb/filho-de-leandro-reconhecido-apos-a-morte-do-cantor-herdou-2-fazendas-criacao-de-gado-e-motel/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Filho-Leandro-1.jpg",
-      "data": "2026-12-26T19:48:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "a5f5fbdeb30b415ce817bf1b1369fc84",
-      "titulo": "Tragédia em SC: Lula diz que Ministério do Idoso irá fiscalizar casas de repouso",
-      "descricao": "Tragédia em SC: Lula diz que Ministério do Idoso irá fiscalizar casas de repouso",
-      "link": "https://www.oliberal.com/politica/tragedia-em-sc-lula-diz-que-ministerio-do-idoso-ira-fiscalizar-casas-de-repouso-1.1207434",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.993332%3A1776427454%2FFoto%2520Ricardo%2520Stuckert.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-26T16:42:22.421222+00:00",
       "categoria": "PARÁ"
     },
     {
