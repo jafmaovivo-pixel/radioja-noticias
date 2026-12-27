@@ -1,6 +1,66 @@
 {
-  "atualizado": "2026-12-27T00:13:33.711261+00:00",
+  "atualizado": "2026-12-27T06:10:33.616242+00:00",
   "noticias": [
+    {
+      "id": "9ac2dd5e0f05cef1a2a371cc18ef07d5",
+      "titulo": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
+      "descricao": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
+      "link": "https://www.oliberal.com/policia/incendio-destroi-cabine-de-bitrem-na-transamazonica-em-novo-repartimento-1.1207545",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207547%3A1798328157%2Fcarreta%2520pega%2520fogo%2520em%2520novo%2520repartimento.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T06:10:32.318737+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "548ff6e88ee613b8b91b193a136dc802",
+      "titulo": "Na véspera do Natal, Brasil registrou temperaturas mais altas que as do deserto do Saara",
+      "descricao": "Na véspera do Natal, Brasil registrou temperaturas mais altas que as do deserto do Saara",
+      "link": "https://www.oliberal.com/brasil/na-vespera-do-natal-brasil-registrou-temperaturas-mais-altas-que-as-do-deserto-do-saara-1.1207548",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.871980%3A1728478871%2FCaptura%2520de%2520tela%25202024-10-09%2520100104.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T06:10:32.318610+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "b732851906f02da8961bd80d893fd3eb",
+      "titulo": "Academia é arrombada na madrugada de sábado (26) na Municipalidade, em Belém",
+      "descricao": "Academia é arrombada na madrugada de sábado (26) na Municipalidade, em Belém",
+      "link": "https://www.oliberal.com/policia/academia-e-arrombada-na-madrugada-de-sabado-26-na-municipalidade-em-belem-1.1207551",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207552%3A1798335035%2Facademia%2520roubada.jpg%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2026-12-27T06:10:31.830827+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "a966a83bf2e62f71fd57e4af4dc0e70e",
+      "titulo": "Previsão do tempo hoje para Uruará (PA): Sol com algumas nuvens e chuva passageira; à noite, muitas nuvens mas com tempo firme",
+      "descricao": "Previsão do tempo hoje em Uruará g1 A previsão do tempo para este domingo (27) para Uruará (PA) é de sol com algumas nuvens e chuva passageira. À noite, muitas nuvens mas com tempo firme. As máximas são de 35°C e as mínimas de 23°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, muitas nuvens. Previsão do tempo de hoje Previsão do tempo para amanhã em Uruará, segunda (28) Para esta segunda (28), a previsão é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. Veja a previsão do tempo para os próximos dias em Uruará (PA). Previsão do tempo nos próximos 8 dias em Uruará g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-uruara-pa-sol-com-algumas-nuvens-e-chuva-passageira-a-noite-muitas-nuvens-mas-com-tempo-firme.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/7hG6KMi-BdiYNVpQ9JjKpEgAlJo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/4/f/fXecDBQGazGOH3vp7mZA/previsao-tempo-uruar-2026-12-27-image-today.jpeg",
+      "data": "2026-12-27T04:06:36+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "3384d1f0a47889392aaef614b55954d8",
+      "titulo": "Previsão do tempo hoje para Santo Antônio do Tauá (PA): Sol o dia todo; muitas nuvens e pancadas de chuva de manhã e à noite",
+      "descricao": "Previsão do tempo hoje em Santo Antônio do Tauá g1 A previsão do tempo para este domingo (27) para Santo Antônio do Tauá (PA) é de sol o dia todo. Muitas nuvens e pancadas de chuva de manhã e à noite. As máximas são de 34°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol, pancadas de chuva e trovoadas. No período da tarde, sol com muitas nuvens. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previsão do tempo para amanhã em Santo Antônio do Tauá, segunda (28) Para esta segunda (28), a previsão é de sol com muitas nuvens e períodos de céu nublado. Noite com pancadas de chuva. Veja a previsão do tempo para os próximos dias em Santo Antônio do Tauá (PA). Previsão do tempo nos próximos 8 dias em Santo Antônio do Tauá g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2026/12/27/previsao-do-tempo-hoje-para-santo-antonio-do-taua-pa-sol-o-dia-todo-muitas-nuvens-e-pancadas-de-chuva-de-manha-e-a-noite.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/ZIVcV8OEWzFkDzrpiCT_PHEEYi8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/Z/RH6pLRSdmsXTRbBT5BEA/previsao-tempo-santo-ant-nio-do-tau-2026-12-27-image-today.jpeg",
+      "data": "2026-12-27T04:06:29+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "87408e574f70482e531d9aeb300aa34d",
+      "titulo": "Marujos e marujas celebram São Benedito em Bragança; veja imagens da festa",
+      "descricao": "São Benedito: veja fotos da festividade em Bragança (PA). Fotos: Irene Almeida Bragança viveu neste sábado (26) o ponto alto da Festividade de São Benedito, com 228 anos de história, reunindo devotos, marujos e marujas nas ruas da cidade. O post Marujos e marujas celebram São Benedito em Bragança; veja imagens da festa apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/marujos-e-marujas-celebram-sao-benedito-em-braganca-veja-imagens-da-festa/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG-20261226-WA0047.jpg",
+      "data": "2026-12-27T01:06:57+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "234fe483d3d3015517217d589d5d0a02",
       "titulo": "Justiça suspende festas com aparelhagens no Campo do Pedreira, em Mosqueiro",
@@ -12,26 +72,6 @@
       "categoria": "PARÁ"
     },
     {
-      "id": "ffca757d94517ce0b9c2a7403bb8cd63",
-      "titulo": "Rogério Márcico, ator e dublador de Barney, dos Flintstones, morre aos 96 anos",
-      "descricao": "Rogério Márcico, ator e dublador de Barney, dos Flintstones, morre aos 96 anos",
-      "link": "https://www.oliberal.com/cultura/rogerio-marcico-ator-e-dublador-de-barney-dos-flintstones-morre-aos-96-anos-1.1207546",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928524%3A1765313474%2F4.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-27T00:13:32.360920+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "9ac2dd5e0f05cef1a2a371cc18ef07d5",
-      "titulo": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
-      "descricao": "Incêndio destrói cabine de bitrem na Transamazônica, em Novo Repartimento",
-      "link": "https://www.oliberal.com/policia/incendio-destroi-cabine-de-bitrem-na-transamazonica-em-novo-repartimento-1.1207545",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1207547%3A1798328157%2Fcarreta%2520pega%2520fogo%2520em%2520novo%2520repartimento.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-27T00:13:32.248499+00:00",
-      "categoria": "PARÁ"
-    },
-    {
       "id": "5ab3a528381290e01723f8b2fd0b856e",
       "titulo": "Quase 30 bairros de Belém e Ananindeua ficam sem água neste sábado; veja o que diz a Águas do Pará",
       "descricao": "Bairros como Marco, Souza e Curió-Utinga estão entre as áreas afetadas nesta quinta-feira (17). - Foto reprodução: Agência Brasil Moradores de quase 30 bairros de Belém e Ananindeua enfrentam falta de água na noite deste sábado (26). A Águas do Pará não informou prazo para normalizar o fornecimento. O post Quase 30 bairros de Belém e Ananindeua ficam sem água neste sábado; veja o que diz a Águas do Pará apareceu primeiro em Diário do Pará .",
@@ -39,46 +79,6 @@
       "fonte": "Diário do Pará",
       "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_torneira_de_agua.jpg",
       "data": "2026-12-27T00:06:20+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "24351246ed060c66a0498d459612a45f",
-      "titulo": "Casal usa helicóptero do Graesp em ensaio de noivado e fotos chamam atenção no Pará",
-      "descricao": "Camila e Bruno celebraram o noivado em ensaio com helicóptero do Graesp, no Pará. Fotos: Reprodução/Instagram Camila Vasconcelos e Bruno Gaspar escolheram uma aeronave do Grupamento Aéreo de Segurança Pública do Pará como cenário para as fotografias que celebram o noivado. O post Casal usa helicóptero do Graesp em ensaio de noivado e fotos chamam atenção no Pará apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/para/estudante-de-enfermagem-anuncia-noivado-com-operador-aerotatico-em-ensaio-com-helicoptero-no-para/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/noivado-Graesp.jpg",
-      "data": "2026-12-26T23:30:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "d5ac4b713ba68e7c35390c3455e87176",
-      "titulo": "Liverpool só empata com Hull City e perde chance de se aproximar dos líderes da Premier League",
-      "descricao": "Liverpool só empata com Hull City e perde chance de se aproximar dos líderes da Premier League",
-      "link": "https://www.oliberal.com/esportes/liverpool-so-empata-com-hull-city-e-perde-chance-de-se-aproximar-dos-lideres-da-premier-league-1.1207519",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.928522%3A1750518873%2FAGENCIAS%2520(1).png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-26T20:33:15.181647+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "6e6086b85e5944b25e300e5cc380eb62",
-      "titulo": "Marujada de Bragança, tradição de 228 anos, reúne fé, dança e devoção a São Benedito, no Pará",
-      "descricao": "Marujada reúne devotos de São Benedito em Bragança, no Pará As homenagens a São Benedito, o \"santo preto\", ganharam tom mais especial na sexta-feira (25), quando os rituais também reverenciaram o nascimento de Jesus Cristo, na Marujada, festividade de religiosidade e manifestação cultural em Bragança, no nordeste do Pará. Para homenagear o Menino Jesus, os marujos e marujas vestiram trajes especiais nas cores azul e branco, colorindo as ruas históricas do município. A festividade, que atrai milhares de devotos e turistas, segue com programação ao longo de todo este sábado (26). ✅ Receba as notícias do g1 Pará direto no WhatsApp A festividade tem início na Igreja de São Benedito, onde o grupo de esmolações entoa a ladainha em latim, mantendo viva a mesma tradição iniciada pelos negros escravizados no século XVIII. Após as orações, o cortejo segue pelas ruas da cidade carregando as três imagens de São Benedito, que representam as praias, as colônias e os campos, até o Barracão da Marujada. No barracão, o ritmo toma conta do ambiente. Ao som ao vivo da rabeca, instrumento que dita o compasso da festa, os participantes dançam ritmos tradicionais da cultura paraense, como: Valsa; Xote; Mazurca; Retumbão; Contra-dança (marcada por uma grande roda e troca de pares). Marujada de São Benedito, em Bragança Marcos Santos/Ag. Pará Origem histórica A história da Marujada remonta ao dia 3 de setembro de 1798. Naquela época, quatorze escravizados que trabalhavam em fazendas da zona rural de Bragança pediram permissão aos senhores para fundar a Irmandade de São Benedito e realizar a primeira festa em homenagem ao santo. Como forma de agradecimento pela autorização concedida, os negros dançaram a Marujada. Segundo João Batista, presidente da Marujada, a permissão dada pelos benfeitores da época deu início a essa tradição que hoje completa 228 anos de história. \"É uma herança de fé e resistência que se mantém viva no coração de Bragança\", afirma o presidente da Marujada, João Batista. Na Marujada de Bragança, as mulheres são maioria e exercem papel de liderança. A figura da \"Capitoa\" representa a autoridade máxima entre os marujos e marujas durante as danças e rituais. A devoção ao \"Glorioso\" é transmitida de pais para filhos. Durante as apresentações, é comum ver casais dançando com crianças de colo, garantindo que as futuras gerações deem continuidade à festividade. Além do aspecto religioso e cultural, a Marujada promove a solidariedade. Em um clube da cidade, a juíza da festa ofereceu um almoço especial para mais de 700 participantes, momento que foi encerrado com a emocionante oração do \"Bendito\". A grandiosidade da festa atrai turistas de diversas regiões do Brasil. Para muitos, o primeiro contato com a Marujada é inesquecível. Programação A Marujada de Bragança continua durante todo o sábado com apresentações culturais. O encerramento oficial das festividades de hoje está previsto para as 23h30, com dois dos momentos mais aguardados pelo público, a derrubada do mastro e o tradicional \"abraço\" na Igreja de São Benedito. VÍDEOS: veja todas as notícias do Pará Leia mais notícias do estado no g1 Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/26/marujada-de-braganca-tradicao-de-228-anos-reune-fe-danca-e-devocao-a-sao-benedito-em-braganca-no-para.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/0KCIWKTSv-EJYfSnia8NMbndOxI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/s/wp47srRQGRoWerlj1DxA/20260302171741-gc00075082-f00291635.webp",
-      "data": "2026-12-26T20:26:26+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "b8583e552d0544e7121f7ff00db3879b",
-      "titulo": "Cão policial Muralha morre durante queima de fogos de artifício em Belém",
-      "descricao": "Cão policial Muralha morre durante queima de fogos de artifício em Belém O cão policial K9 Muralha, que fazia parte do Canil da Guarda Municipal de Belém, morreu na madrugada de Natal, nesta sexta-feira (25), depois de se assustar com os fogos de artifício. Ao tentar fugir do barulho, o animal ficou preso em uma estrutura do canil e acabou se enforcando. Muralha integrava a equipe de Ações Táticas com Cães (Atac), vinculada ao Grupamento de Ações Táticas (GAT) da corporação. Homenagem nas redes sociais Cão K9 Muralha. Reprocução / Redes sociais Em uma publicação nas redes sociais, o secretário executivo de Ordem Pública e Defesa Civil, João Vitor dos Santos Magalhães, homenageou o cão e questionou o uso dos fogos. \"Eu não falo aqui só por cães. Eu quero entender até quando as pessoas irão normalizar isso. Não é só por animais, eu já tive oportunidade de conviver com crianças autistas e eu sei o quanto isso é prejudicial à saúde das crianças, animais e até idosos. Até quando vamos normalizar isso?\", disse. Em outra homenagem, o secretário relembrou o trabalho que fez ao lado de Muralha em diversas operações da Guarda Municipal e destacou a contribuição do cão nas buscas e ações da corporação. \"Muralha deixa sua marca na história do grupamento e será sempre lembrado pela dedicação, bravura e pelos serviços prestados à nossa cidade. Meus sentimentos a todos os integrantes do Canil e a todos que tiveram a honra de trabalhar ao lado dele. Descanse em paz, guerreiro\", escreveu. VÍDEOS com as principais notícias do Pará",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/26/cao-policial-muralha-morre-durante-queima-de-fogos-de-artificio-em-belem.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/Qf8PWbCO9ejjRgyBXkjq2XS5pWQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/B/RQyOVxQGmuH0wylAg5GA/geral-g1-114-.png",
-      "data": "2026-12-26T15:33:26+00:00",
       "categoria": "PARÁ"
     }
   ]
