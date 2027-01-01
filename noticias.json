@@ -1,6 +1,56 @@
 {
-  "atualizado": "2026-12-31T22:24:41.402234+00:00",
+  "atualizado": "2027-01-01T02:58:04.558753+00:00",
   "noticias": [
+    {
+      "id": "a30018a8c5384427e7d03bbeb107328c",
+      "titulo": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
+      "descricao": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
+      "link": "https://www.oliberal.com/mundo/macron-diz-em-discurso-de-despedida-de-ano-novo-que-historia-julgara-seus-10-anos-no-poder-1.1208927",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T02:58:02.225715+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "bae1dbae1901f8c8a5c54aed243febcd",
+      "titulo": "Forças Armadas aumentam presença nas ruas de Havana após ataque dos EUA a Cuba",
+      "descricao": "Forças Armadas aumentam presença nas ruas de Havana após ataque dos EUA a Cuba",
+      "link": "https://www.oliberal.com/mundo/forcas-armadas-aumentam-presenca-nas-ruas-de-havana-apos-ataque-dos-eua-a-cuba-1.1208928",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T02:58:01.644020+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "03869f49f6b71f66967535eb7f98dfe1",
+      "titulo": "Trump defende uso de lei da Guerra Fria para investigar acusados de ligação com governo cubano",
+      "descricao": "Trump defende uso de lei da Guerra Fria para investigar acusados de ligação com governo cubano",
+      "link": "https://www.oliberal.com/mundo/trump-defende-uso-de-lei-da-guerra-fria-para-investigar-acusados-de-ligacao-com-governo-cubano-1.1208930",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T02:58:01.242367+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "190f444c5fba5ee70299fea4782a55c2",
+      "titulo": "Governo anuncia reforço de brigadistas e R$ 103 milhões contra incêndios no Pará; veja medidas",
+      "descricao": "Ministro Waldez Góes e comitiva federal detalham apoio aos municípios atingidos por incêndios florestais - Foto reprodução: Sergio Dutti/MIDR O Governo Federal anuncia reforço de brigadistas, aeronaves e recursos financeiros para combater incêndios florestais no oeste do Pará. O post Governo anuncia reforço de brigadistas e R$ 103 milhões contra incêndios no Pará; veja medidas apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/para/governo-anuncia-reforco-de-brigadistas-e-r-103-milhoes-contra-incendios-no-para-veja-medidas/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_9940.jpeg",
+      "data": "2026-12-31T23:51:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "bacd29117e56eeca15762e3f3fd1065c",
+      "titulo": "Ídolo do Paysandu, ex-São Paulo e Remo, Vélber Risadinha aparece roçando sítio; veja o vídeo",
+      "descricao": "Ao lado do irmão, apareceu roçando um sítio, longe dos gramados. Ex-meia do Paysandu e do Remo, Vélber Risadinha apareceu roçando um sítio ao lado do irmão em vídeo publicado nas redes sociais. O post Ídolo do Paysandu, ex-São Paulo e Remo, Vélber Risadinha aparece roçando sítio; veja o vídeo apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/bola/idolo-do-paysandu-ex-sao-paulo-e-remo-velber-risadinha-aparece-rocando-sitio-veja-o-video/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_8094.jpeg",
+      "data": "2026-12-31T23:00:00+00:00",
+      "categoria": "PARÁ"
+    },
     {
       "id": "c2d93ba49671b64dc78482841e90c179",
       "titulo": "Governo do Pará e Prefeitura de Belém são proibidos de usar fogos com barulho no Réveillon",
@@ -9,46 +59,6 @@
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208727%3A1798683493%2FDivulga%C3%A7%C3%A3o%2520Queima%2520de%2520fogos%2520de%2520artif%C3%ADcio.png%3Ff%3D187%3A100%26w%3D1200",
       "data": "2026-12-31T22:24:40.381528+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e5656cdd13c2397ae2b8a764c54f749e",
-      "titulo": "Igor Normando promete reforço no trânsito para show de Anitta e jogo do Remo em Belém",
-      "descricao": "Igor Normando promete reforço no trânsito para show de Anitta e jogo do Remo em Belém",
-      "link": "https://www.oliberal.com/esportes/igor-normando-promete-reforco-no-transito-para-show-de-anitta-e-jogo-do-remo-em-belem-1.1208920",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.877352%3A1770414533%2FIgor%2520Normando%2520candidato%2520a%2520prefeito%2520de%2520bel%C3%A9m.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-31T22:24:40.259035+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "e956b78f59932fe09c76a2bbb16f6131",
-      "titulo": "Mangal das Garças abre programação de 2027 em Belém neste domingo (3)",
-      "descricao": "Mangal das Garças abre programação de 2027 em Belém neste domingo (3)",
-      "link": "https://www.oliberal.com/belem/mangal-das-garcasabre-programacao-de-2027-em-belem-neste-domingo-3-1.1208922",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208923%3A1798753190%2FBeatriz%2520Santos%2520Divulga%C3%A7%C3%A3o.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-31T22:24:40.134400+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "926ff754d7b15b4d5743875895505991",
-      "titulo": "Nota de R$ 2 embaixo do pé: conheça a simpatia para atrair dinheiro em 2027",
-      "descricao": "Ritual orientado pela taróloga Isabel Fogaça começa à meia-noite e termina com a cédula sendo gasta no dia 1º, simbolizando a circulação do dinheiro. Ritual orientado pela taróloga Isabel Fogaça começa à meia-noite e termina com a cédula sendo gasta no dia 1º, simbolizando a circulação do dinheiro. O post Nota de R$ 2 embaixo do pé: conheça a simpatia para atrair dinheiro em 2027 apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/cotidiano/simpatia-nota-2-reais-ano-novo-2027/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/cedulas-do-brasil-plano-real-1994-ate-dias-atuais-2-reais-2003-fe-c-256-p-1723943654979.jpg",
-      "data": "2026-12-31T22:14:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "33dca063f145c2681d2c8c7405105ec0",
-      "titulo": "R$ 156 milhões em um ano: entenda como o príncipe William ganha essa fortuna",
-      "descricao": "Apesar da isenção, príncipe paga imposto de renda voluntariamente Valor saiu do Ducado da Cornualha, patrimônio criado em 1337 que William administra desde a chegada de Charles III ao trono O post R$ 156 milhões em um ano: entenda como o príncipe William ganha essa fortuna apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/noticias/mundo/principe-william-renda-ducado-cornualha/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_SaveClip_App_575281275_18289747132272722_5378240724851156583_n.jpg",
-      "data": "2026-12-31T22:13:17+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -69,16 +79,6 @@
       "fonte": "G1",
       "imagem": "https://s2-g1.glbimg.com/xOYJN3Ztp1EUC8xjY2Fudysbc-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/ZrRxXdR1m9L4yDVJUMnQ/20260709121353-gf00027543-f00536406.webp",
       "data": "2026-12-31T19:25:54+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "2abec532cf51763d8777b8ee4711cee4",
-      "titulo": "Após queimadas, Justiça ordena assistência a indígenas e quilombolas em Porto de Moz (PA)",
-      "descricao": "Após queimadas, Justiça ordena assistência a indígenas e quilombolas em Porto de Moz (PA)",
-      "link": "https://www.oliberal.com/para/apos-queimadas-justica-ordena-assistencia-a-indigenas-e-quilombolas-em-porto-de-moz-pa-1.1208839",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208841%3A1798733212%2FWhatsApp%2520Image%25202026-12-31%2520at%252013.00.48.jpeg%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-31T16:35:22.565033+00:00",
       "categoria": "PARÁ"
     }
   ]
