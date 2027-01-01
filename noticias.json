@@ -1,24 +1,14 @@
 {
-  "atualizado": "2027-01-01T02:58:04.558753+00:00",
+  "atualizado": "2027-01-01T10:39:42.668802+00:00",
   "noticias": [
     {
-      "id": "a30018a8c5384427e7d03bbeb107328c",
-      "titulo": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
-      "descricao": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
-      "link": "https://www.oliberal.com/mundo/macron-diz-em-discurso-de-despedida-de-ano-novo-que-historia-julgara-seus-10-anos-no-poder-1.1208927",
+      "id": "93b3b30193a9c5bcad2182588530b704",
+      "titulo": "Governo do Pará e Prefeitura de Belém são proibidos de usar fogos com barulho",
+      "descricao": "Governo do Pará e Prefeitura de Belém são proibidos de usar fogos com barulho",
+      "link": "https://www.oliberal.com/belem/governo-do-para-e-prefeitura-de-belem-s-o-proibidos-de-usar-fogos-com-barulho-no-reveillon-1.1208916",
       "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2027-01-01T02:58:02.225715+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "bae1dbae1901f8c8a5c54aed243febcd",
-      "titulo": "Forças Armadas aumentam presença nas ruas de Havana após ataque dos EUA a Cuba",
-      "descricao": "Forças Armadas aumentam presença nas ruas de Havana após ataque dos EUA a Cuba",
-      "link": "https://www.oliberal.com/mundo/forcas-armadas-aumentam-presenca-nas-ruas-de-havana-apos-ataque-dos-eua-a-cuba-1.1208928",
-      "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2027-01-01T02:58:01.644020+00:00",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208727%3A1798683493%2FDivulga%C3%A7%C3%A3o%2520Queima%2520de%2520fogos%2520de%2520artif%C3%ADcio.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T10:39:41.753499+00:00",
       "categoria": "PARÁ"
     },
     {
@@ -28,57 +18,67 @@
       "link": "https://www.oliberal.com/mundo/trump-defende-uso-de-lei-da-guerra-fria-para-investigar-acusados-de-ligacao-com-governo-cubano-1.1208930",
       "fonte": "O Liberal",
       "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2027-01-01T02:58:01.242367+00:00",
+      "data": "2027-01-01T10:39:41.504345+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "190f444c5fba5ee70299fea4782a55c2",
-      "titulo": "Governo anuncia reforço de brigadistas e R$ 103 milhões contra incêndios no Pará; veja medidas",
-      "descricao": "Ministro Waldez Góes e comitiva federal detalham apoio aos municípios atingidos por incêndios florestais - Foto reprodução: Sergio Dutti/MIDR O Governo Federal anuncia reforço de brigadistas, aeronaves e recursos financeiros para combater incêndios florestais no oeste do Pará. O post Governo anuncia reforço de brigadistas e R$ 103 milhões contra incêndios no Pará; veja medidas apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/para/governo-anuncia-reforco-de-brigadistas-e-r-103-milhoes-contra-incendios-no-para-veja-medidas/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_9940.jpeg",
-      "data": "2026-12-31T23:51:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "bacd29117e56eeca15762e3f3fd1065c",
-      "titulo": "Ídolo do Paysandu, ex-São Paulo e Remo, Vélber Risadinha aparece roçando sítio; veja o vídeo",
-      "descricao": "Ao lado do irmão, apareceu roçando um sítio, longe dos gramados. Ex-meia do Paysandu e do Remo, Vélber Risadinha apareceu roçando um sítio ao lado do irmão em vídeo publicado nas redes sociais. O post Ídolo do Paysandu, ex-São Paulo e Remo, Vélber Risadinha aparece roçando sítio; veja o vídeo apareceu primeiro em Diário do Pará .",
-      "link": "https://diariodopara.com.br/bola/idolo-do-paysandu-ex-sao-paulo-e-remo-velber-risadinha-aparece-rocando-sitio-veja-o-video/",
-      "fonte": "Diário do Pará",
-      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/IMG_8094.jpeg",
-      "data": "2026-12-31T23:00:00+00:00",
-      "categoria": "PARÁ"
-    },
-    {
-      "id": "c2d93ba49671b64dc78482841e90c179",
-      "titulo": "Governo do Pará e Prefeitura de Belém são proibidos de usar fogos com barulho no Réveillon",
-      "descricao": "Governo do Pará e Prefeitura de Belém são proibidos de usar fogos com barulho no Réveillon",
-      "link": "https://www.oliberal.com/belem/governo-do-para-e-prefeitura-de-belem-sao-proibidos-de-usar-fogos-com-barulho-no-reveillon-1.1208916",
+      "id": "74c2124cba7a1ca38f3a9a497cc800af",
+      "titulo": "Homem é morto a golpes de canivete na zona rural de Altamira",
+      "descricao": "Homem é morto a golpes de canivete na zona rural de Altamira",
+      "link": "https://www.oliberal.com/policia/homem-e-morto-a-golpes-de-canivete-na-zona-rural-de-altamira-1.1208937",
       "fonte": "O Liberal",
-      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208727%3A1798683493%2FDivulga%C3%A7%C3%A3o%2520Queima%2520de%2520fogos%2520de%2520artif%C3%ADcio.png%3Ff%3D187%3A100%26w%3D1200",
-      "data": "2026-12-31T22:24:40.381528+00:00",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.1208938%3A1798799465%2FHOMIC%C3%8DDIO-ALTAMIRA-.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T10:39:41.503749+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "01347a4e7168da24c3b498b2bedb35f7",
-      "titulo": "Governo do Pará nega que bombeiros estejam de férias e rebate fala de Lula sobre incêndios",
-      "descricao": "Pará volta ao topo do ranking nacional de queimadas; estado enfrenta emergência ambiental O governo do Pará negou, nesta quinta-feira (31), que a tropa que combate os incêndios florestais no estado tenha sido colocada de férias. A informação foi dada em nota, após o presidente Lula (PT) dizer que a governadora do Pará, Hana Ghassan, deu férias a bombeiros durante a crise de incêndios. \"O efetivo segue mobilizado e atuando diuturnamente no combate aos incêndios florestais, com foco principal no oeste paraense e no atendimento a outras demandas em todo o estado, mantendo a sua capacidade operacional de resposta\", diz a nota. A fala do presidente Luiz Inácio Lula da Silva ocorreu durante uma transmissão ao vivo com o deputado federal André Janones (Rede-MG). \"Recebi informação que a governadora deu férias pros bombeiros, deu férias pros brigadistas que estavam lá, sabe? E o incêndio voltou...\", disse Lula. Presidente da República, Luiz Inácio Lula da Silva, e Primeira Dama do Brasil, Rosângela Lula da Silva durante Live nas Redes Sociais com o Exército do Lula e o deputado federal André Janones. Ricardo Stuckert / PR O oeste do Pará e a região do Baixo Amazonas concentraram as maiores áreas destruídas por incêndios no Brasil em novembro. Segundo dados do Monitor do Fogo, do MapBiomas, das dez cidades que mais queimaram em todo o país no mês, nove ficam na região. O avanço das queimadas e da poluição fez o número de pessoas atendidas com sintomas de intoxicação por fumaça passar de 1,5 mil em Santarém. Segundo balanço da Secretaria Municipal de Saúde (Semsa), a cidade soma 1.506 casos em 2026. Reforço federal Nesta quinta-feira (31), o Governo Federal anunciou a liberação de R$ 100 milhões adicionais e a ampliação do efetivo de brigadistas para intensificar o combate ao fogo no Pará. O anúncio foi feito em entrevista coletiva na sede do Instituto Chico Mendes de Conservação da Biodiversidade (ICMBio), em Santarém, no oeste do estado. ✅ Clique e siga o canal do g1 PA no WhatsApp Lula afirmou durante a live que o Governo Federal faz o papel que cabe a ele. Segundo o presidente, estados e municípios próximos aos incêndios precisam cooperar. Ele disse que cada município deve ter brigadista, porque o incêndio acontece no município, e que o prefeito sabe se a terra atingida é particular ou pública. VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/31/governo-do-para-nega-que-bombeiros-estejam-de-ferias-e-rebate-fala-de-lula-sobre-incendios.ghtml",
-      "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/I-gj2Ckx-sBYTNCPyLNtYRy8Si0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/J/yw932dRGWoumnG15dkvA/55736238615-d9d8319e86-k.jpg",
-      "data": "2026-12-31T21:34:21+00:00",
+      "id": "096b64485293bf0f93a9991dd3d545ad",
+      "titulo": "Horóscopo de janeiro de 2027: o que esperar para cada um dos 12 signos",
+      "descricao": "Movimentos planetários estimulam atitudes estratégicas e concretização de objetivos Mês favorece a organização de ideias e a definição de prioridades, mas pede paciência diante de instabilidades nos relacionamentos O post Horóscopo de janeiro de 2027: o que esperar para cada um dos 12 signos apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/entretenimento/voce/horoscopo-janeiro-2027-previsoes-12-signos/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-horoscopo-de-hoje-4-de-dezembro-de-2026-734938.jpg",
+      "data": "2027-01-01T09:00:00+00:00",
       "categoria": "PARÁ"
     },
     {
-      "id": "1cc1826e2d5737ab44f57bee9e63c575",
-      "titulo": "Mangal das Garças abre 2027 com oficina para crianças em Belém",
-      "descricao": "Mangal das Garças, em Belém Reprodução / Agência Pará O Parque Zoobotânico Mangal das Garças, em Belém, realiza mais uma edição do Projeto Ecoarte neste domingo (3), para abrir 2027. A programação é gratuita e ocorre no anfiteatro do parque, próximo ao Borboletário, a partir das 10h. A oficina que abre a edição é de produção de carimbos com elementos naturais. A proposta é que as crianças busquem folhas soltas ou pequenos galhos. Esses materiais serão usados como carimbos em um painel individual de E.V.A. ✅ Clique e siga o canal do g1 PA no WhatsApp Segundo Fernanda Scaramuzzini, gerente de Marketing, Comunicação e Cultural da OS Pará 2000, empresa que administra o Mangal, o objetivo é proporcionar às crianças um momento de exploração de diferentes texturas e suas aplicações no papel. O funcionamento do parque é de terça-feira a domingo, das 8h às 18h. O parque fecha às segundas-feiras para manutenção. 🕘 Horários das atividades 8h30: alimentação das iguanas 10h: soltura das borboletas (consultar disponibilidade na bilheteria) 10h15: alimentação das tartarugas 11h: alimentação das garças 16h30: passeio com as corujas (de terça a sexta-feira) O Ecoarte é uma realização do Governo do Pará, por meio da Secretaria de Estado de Turismo (Setur), e da Organização Social Pará 2000. Agora no g1 Outros espaços do parque Além da programação infantil, o Parque Zoobotânico tem outros espaços para visitação. Entre as áreas monitoradas estão: Reserva José Márcio Ayres (Borboletário); Farol de Belém; Memorial Amazônico da Navegação. Para conhecer esses ambientes, é necessário comprar os ingressos antes na bilheteria. Acesso aos espaços monitorados (Borboletário e Memorial Amazônico da Navegação): R$ 9 (inteira) e R$ 4,50 (meia). Crianças até 7 anos, PCDs, autistas e idosos com mais de 60 anos não pagam. VÍDEOS: veja todas as notícias do Pará Confira outras notícias do estado no g1 PA",
-      "link": "https://g1.globo.com/pa/para/noticia/2026/12/31/mangal-das-garcas-abre-2027-com-oficina-para-criancas-em-belem.ghtml",
+      "id": "d817062ecbe84402505affe520f668dc",
+      "titulo": "Horóscopo de 1º de janeiro de 2027: como cada signo pode abrir o ano cuidando de si",
+      "descricao": "Inseguranças e cobranças podem aparecer, mas o dia favorece autoestima, diálogo e limites mais saudáveis nas relações Inseguranças e cobranças podem aparecer, mas o dia favorece autoestima, diálogo e limites mais saudáveis nas relações O post Horóscopo de 1º de janeiro de 2027: como cada signo pode abrir o ano cuidando de si apareceu primeiro em Diário do Pará .",
+      "link": "https://diariodopara.com.br/noticias/curiosidades/horoscopo-do-dia-01-01-2027-previsao-dos-signos/",
+      "fonte": "Diário do Pará",
+      "imagem": "https://uploads.diariodopara.com.br/imagens/2026/10/Cinco-signos-dourados-da-resiliencia.png",
+      "data": "2027-01-01T08:16:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "0e969761716e8ab78d3321fc19fed469",
+      "titulo": "Previsão do tempo hoje para Viseu (PA): Sol com muitas nuvens durante o dia e períodos de céu nublado; noite com muitas nuvens",
+      "descricao": "Previsão do tempo hoje em Viseu g1 A previsão do tempo para esta sexta-feira (1) para Viseu (PA) é de sol com muitas nuvens durante o dia e períodos de céu nublado. Noite com muitas nuvens. As máximas são de 32°C e as mínimas de 26°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol com muitas nuvens. À noite, muitas nuvens. Previsão do tempo de hoje Previsão do tempo para amanhã em Viseu, sábado (2) Para este sábado (2), a previsão é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. Veja a previsão do tempo para os próximos dias em Viseu (PA). Previsão do tempo nos próximos 8 dias em Viseu g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-viseu-pa-sol-com-muitas-nuvens-durante-o-dia-e-periodos-de-ceu-nublado-noite-com-muitas-nuvens.ghtml",
       "fonte": "G1",
-      "imagem": "https://s2-g1.glbimg.com/xOYJN3Ztp1EUC8xjY2Fudysbc-o=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/b/S/ZrRxXdR1m9L4yDVJUMnQ/20260709121353-gf00027543-f00536406.webp",
-      "data": "2026-12-31T19:25:54+00:00",
+      "imagem": "https://s2-g1.glbimg.com/HGquISoHaGJhl4xfeouwcmgueAg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/d/1/Sg6MAoS46DBFoHnwNKTQ/previsao-tempo-viseu-2027-01-01-image-today.jpeg",
+      "data": "2027-01-01T04:06:00+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "2d4d2f477650d1866639f51a8a029182",
+      "titulo": "Previsão do tempo hoje para Trairão (PA): Sol com muitas nuvens; pancadas de chuva à tarde e à noite",
+      "descricao": "Previsão do tempo hoje em Trairão g1 A previsão do tempo para esta sexta-feira (1) para Trairão (PA) é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. As máximas são de 33°C e as mínimas de 24°C. Clique aqui para ver a previsão em todo o Brasil. Durante a manhã, sol com muitas nuvens. No período da tarde, sol, pancadas de chuva e trovoadas. À noite, pancadas de chuva e trovoadas. Previsão do tempo de hoje Previsão do tempo para amanhã em Trairão, sábado (2) Para este sábado (2), a previsão é de sol com muitas nuvens. Pancadas de chuva à tarde e à noite. Veja a previsão do tempo para os próximos dias em Trairão (PA). Previsão do tempo nos próximos 8 dias em Trairão g1 Previsão do tempo para os próximos 8 dias 📱 Baixe o app do g1 para ver notícias em tempo real e de graça. As informações são da Climatempo. Encontrou algum erro nestas informações? Escreva para o g1. Esta reportagem foi produzida de modo automático com dados fornecidos pela Climatempo. Clique aqui para saber mais. Se houver novas informações relevantes, a reportagem pode ser atualizada. Se você perceber algum erro nas informações desta reportagem, por favor nos informe por meio do formulário disponível neste link.",
+      "link": "https://g1.globo.com/pa/para/previsao-do-tempo/noticia/2027/01/01/previsao-do-tempo-hoje-para-trairao-pa-sol-com-muitas-nuvens-pancadas-de-chuva-a-tarde-e-a-noite.ghtml",
+      "fonte": "G1",
+      "imagem": "https://s2-g1.glbimg.com/EvuNR_nz-XzdUAbnXnlhvQx0fNg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/B/p/EhLdUaRTSyIiIbRkUX0w/previsao-tempo-trair-o-2027-01-01-image-today.jpeg",
+      "data": "2027-01-01T04:05:54+00:00",
+      "categoria": "PARÁ"
+    },
+    {
+      "id": "a30018a8c5384427e7d03bbeb107328c",
+      "titulo": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
+      "descricao": "Macron diz, em discurso de despedida de Ano Novo, que 'história julgará' seus 10 anos no poder",
+      "link": "https://www.oliberal.com/mundo/macron-diz-em-discurso-de-despedida-de-ano-novo-que-historia-julgara-seus-10-anos-no-poder-1.1208927",
+      "fonte": "O Liberal",
+      "imagem": "https://www.oliberal.com/api/og-image?src=%2Fimage%2Fpolicy%3A1.924304%3A1750513230%2FAGENCIAS.png%3Ff%3D187%3A100%26w%3D1200",
+      "data": "2027-01-01T02:58:02.225715+00:00",
       "categoria": "PARÁ"
     }
   ]
